@@ -1,0 +1,31 @@
+# secrets / local config (never commit)
+.env
+.env.*
+!.env.example
+
+backend/.env
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+vevn/
+env/
+instance/
+backend/instance/
+*.db
+.sqlite3 
+.pytest_cache/
+
+# node
+node_modules/
+build/
+dist/
+coverage/
+frontend/build/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/

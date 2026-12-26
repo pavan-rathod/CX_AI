@@ -1,0 +1,5 @@
+# Optional heavy AI extras (several GB). Enable with NLP_USE_TRANSFORMERS=true / RAG_USE_VECTOR_DB=true
+transformers==4.41.2
+torch==2.3.1
+sentence-transformers==3.0.0
+chromadb==0.5.3

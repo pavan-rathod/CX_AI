@@ -1,0 +1,2 @@
+# Only needed with PROCESSING_MODE=kafka. (kafka-python 2.0.2 does not import on Python 3.12; use the maintained fork.)
+kafka-python-ng==2.2.2

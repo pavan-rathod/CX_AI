@@ -1,0 +1,5402 @@
+[
+ {
+  "Date": "13/08/2026",
+  "Customer ID": "C1340",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "13/08/2026",
+  "Customer ID": "C1228",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "13/08/2026",
+  "Customer ID": "C1211",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible."
+ },
+ {
+  "Date": "13/08/2026",
+  "Customer ID": "C1091",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "13/08/2026",
+  "Customer ID": "C1270",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "14/08/2026",
+  "Customer ID": "C1039",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "14/08/2026",
+  "Customer ID": "C1271",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation."
+ },
+ {
+  "Date": "14/08/2026",
+  "Customer ID": "C1150",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "14/08/2026",
+  "Customer ID": "C1067",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "14/08/2026",
+  "Customer ID": "C1259",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "14/08/2026",
+  "Customer ID": "C1073",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Broadband has been down for three days and the technician did not come."
+ },
+ {
+  "Date": "14/08/2026",
+  "Customer ID": "C1409",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "15/08/2026",
+  "Customer ID": "C1357",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "15/08/2026",
+  "Customer ID": "C1018",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "16/08/2026",
+  "Customer ID": "C1310",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "My data pack expired early and the benefits were not credited. If this continues I will port out."
+ },
+ {
+  "Date": "16/08/2026",
+  "Customer ID": "C1292",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "SIM got blocked suddenly and the store keeps asking for the same documents again."
+ },
+ {
+  "Date": "16/08/2026",
+  "Customer ID": "C1393",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "16/08/2026",
+  "Customer ID": "C1416",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "17/08/2026",
+  "Customer ID": "C1342",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "17/08/2026",
+  "Customer ID": "C1343",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "17/08/2026",
+  "Customer ID": "C1386",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Roaming charges were added even though I never left the city. If this continues I will port out."
+ },
+ {
+  "Date": "17/08/2026",
+  "Customer ID": "C1345",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "17/08/2026",
+  "Customer ID": "C1406",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "17/08/2026",
+  "Customer ID": "C1215",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "18/08/2026",
+  "Customer ID": "C1285",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "18/08/2026",
+  "Customer ID": "C1259",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "18/08/2026",
+  "Customer ID": "C1128",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "18/08/2026",
+  "Customer ID": "C1122",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Recharge failed but the money was deducted, still not refunded after 5 days."
+ },
+ {
+  "Date": "18/08/2026",
+  "Customer ID": "C1103",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "18/08/2026",
+  "Customer ID": "C1224",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "19/08/2026",
+  "Customer ID": "C1249",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "19/08/2026",
+  "Customer ID": "C1028",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "19/08/2026",
+  "Customer ID": "C1145",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "19/08/2026",
+  "Customer ID": "C1397",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "19/08/2026",
+  "Customer ID": "C1171",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+ },
+ {
+  "Date": "20/08/2026",
+  "Customer ID": "C1135",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "20/08/2026",
+  "Customer ID": "C1247",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "21/08/2026",
+  "Customer ID": "C1132",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible."
+ },
+ {
+  "Date": "21/08/2026",
+  "Customer ID": "C1087",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "21/08/2026",
+  "Customer ID": "C1138",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "21/08/2026",
+  "Customer ID": "C1095",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "21/08/2026",
+  "Customer ID": "C1219",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "22/08/2026",
+  "Customer ID": "C1321",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "22/08/2026",
+  "Customer ID": "C1114",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "22/08/2026",
+  "Customer ID": "C1082",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "22/08/2026",
+  "Customer ID": "C1387",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Roaming charges were added even though I never left the city."
+ },
+ {
+  "Date": "23/08/2026",
+  "Customer ID": "C1351",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "23/08/2026",
+  "Customer ID": "C1137",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "24/08/2026",
+  "Customer ID": "C1279",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "25/08/2026",
+  "Customer ID": "C1083",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "25/08/2026",
+  "Customer ID": "C1298",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Raised a complaint two weeks ago and still no response from customer service."
+ },
+ {
+  "Date": "25/08/2026",
+  "Customer ID": "C1254",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "25/08/2026",
+  "Customer ID": "C1081",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "25/08/2026",
+  "Customer ID": "C1214",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "26/08/2026",
+  "Customer ID": "C1064",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "26/08/2026",
+  "Customer ID": "C1051",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "26/08/2026",
+  "Customer ID": "C1348",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "26/08/2026",
+  "Customer ID": "C1313",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "26/08/2026",
+  "Customer ID": "C1106",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "27/08/2026",
+  "Customer ID": "C1265",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "27/08/2026",
+  "Customer ID": "C1252",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Dropped calls three times today while talking to a client, very unprofessional."
+ },
+ {
+  "Date": "27/08/2026",
+  "Customer ID": "C1420",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "27/08/2026",
+  "Customer ID": "C1128",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "No internet since morning, the line is down and support only gives a ticket number. If this continues I will port out."
+ },
+ {
+  "Date": "28/08/2026",
+  "Customer ID": "C1248",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "28/08/2026",
+  "Customer ID": "C1251",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "28/08/2026",
+  "Customer ID": "C1287",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "My new SIM is still not activated after 4 days, KYC pending with no update."
+ },
+ {
+  "Date": "28/08/2026",
+  "Customer ID": "C1133",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "28/08/2026",
+  "Customer ID": "C1093",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "28/08/2026",
+  "Customer ID": "C1006",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "29/08/2026",
+  "Customer ID": "C1106",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "29/08/2026",
+  "Customer ID": "C1409",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Offer expired the day before it was advertised to end."
+ },
+ {
+  "Date": "29/08/2026",
+  "Customer ID": "C1349",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained. If this continues I will port out."
+ },
+ {
+  "Date": "29/08/2026",
+  "Customer ID": "C1213",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "29/08/2026",
+  "Customer ID": "C1189",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "29/08/2026",
+  "Customer ID": "C1251",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "30/08/2026",
+  "Customer ID": "C1091",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "30/08/2026",
+  "Customer ID": "C1323",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "30/08/2026",
+  "Customer ID": "C1250",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "30/08/2026",
+  "Customer ID": "C1172",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "30/08/2026",
+  "Customer ID": "C1045",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "31/08/2026",
+  "Customer ID": "C1352",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "31/08/2026",
+  "Customer ID": "C1204",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "31/08/2026",
+  "Customer ID": "C1351",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible."
+ },
+ {
+  "Date": "31/08/2026",
+  "Customer ID": "C1242",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "31/08/2026",
+  "Customer ID": "C1032",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "31/08/2026",
+  "Customer ID": "C1289",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor. If this continues I will port out."
+ },
+ {
+  "Date": "31/08/2026",
+  "Customer ID": "C1128",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "01/09/2026",
+  "Customer ID": "C1265",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "01/09/2026",
+  "Customer ID": "C1358",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "01/09/2026",
+  "Customer ID": "C1165",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "01/09/2026",
+  "Customer ID": "C1012",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Broadband has been down for three days and the technician did not come."
+ },
+ {
+  "Date": "01/09/2026",
+  "Customer ID": "C1334",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "02/09/2026",
+  "Customer ID": "C1337",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "02/09/2026",
+  "Customer ID": "C1235",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "02/09/2026",
+  "Customer ID": "C1162",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "02/09/2026",
+  "Customer ID": "C1344",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "02/09/2026",
+  "Customer ID": "C1194",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "03/09/2026",
+  "Customer ID": "C1390",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "03/09/2026",
+  "Customer ID": "C1337",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "03/09/2026",
+  "Customer ID": "C1381",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "03/09/2026",
+  "Customer ID": "C1187",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "04/09/2026",
+  "Customer ID": "C1219",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "04/09/2026",
+  "Customer ID": "C1329",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "SIM got blocked suddenly and the store keeps asking for the same documents again."
+ },
+ {
+  "Date": "04/09/2026",
+  "Customer ID": "C1215",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "04/09/2026",
+  "Customer ID": "C1129",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "04/09/2026",
+  "Customer ID": "C1003",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "05/09/2026",
+  "Customer ID": "C1262",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "05/09/2026",
+  "Customer ID": "C1262",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "06/09/2026",
+  "Customer ID": "C1372",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "06/09/2026",
+  "Customer ID": "C1097",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "06/09/2026",
+  "Customer ID": "C1272",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "06/09/2026",
+  "Customer ID": "C1140",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "06/09/2026",
+  "Customer ID": "C1119",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1172",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1052",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1116",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1361",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1014",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1109",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1074",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "07/09/2026",
+  "Customer ID": "C1057",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible."
+ },
+ {
+  "Date": "08/09/2026",
+  "Customer ID": "C1408",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "08/09/2026",
+  "Customer ID": "C1280",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "08/09/2026",
+  "Customer ID": "C1024",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "08/09/2026",
+  "Customer ID": "C1272",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "08/09/2026",
+  "Customer ID": "C1346",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation."
+ },
+ {
+  "Date": "08/09/2026",
+  "Customer ID": "C1194",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "09/09/2026",
+  "Customer ID": "C1063",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "09/09/2026",
+  "Customer ID": "C1311",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+ },
+ {
+  "Date": "09/09/2026",
+  "Customer ID": "C1073",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "09/09/2026",
+  "Customer ID": "C1118",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "09/09/2026",
+  "Customer ID": "C1272",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Spam calls from your marketing team at night, this is harassment. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "10/09/2026",
+  "Customer ID": "C1254",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "10/09/2026",
+  "Customer ID": "C1164",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "10/09/2026",
+  "Customer ID": "C1410",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "10/09/2026",
+  "Customer ID": "C1140",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Roaming charges were added even though I never left the city."
+ },
+ {
+  "Date": "10/09/2026",
+  "Customer ID": "C1316",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "11/09/2026",
+  "Customer ID": "C1311",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "11/09/2026",
+  "Customer ID": "C1357",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "11/09/2026",
+  "Customer ID": "C1233",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "11/09/2026",
+  "Customer ID": "C1021",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "12/09/2026",
+  "Customer ID": "C1188",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "12/09/2026",
+  "Customer ID": "C1331",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Plan validity was reduced without any notice, this is misleading."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1200",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1265",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1041",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1027",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1165",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1145",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1415",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1173",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1354",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1038",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1366",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "My new SIM is still not activated after 4 days, KYC pending with no update."
+ },
+ {
+  "Date": "13/09/2026",
+  "Customer ID": "C1202",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "14/09/2026",
+  "Customer ID": "C1139",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Dropped calls three times today while talking to a client, very unprofessional."
+ },
+ {
+  "Date": "16/09/2026",
+  "Customer ID": "C1101",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "No internet since morning, the line is down and support only gives a ticket number."
+ },
+ {
+  "Date": "16/09/2026",
+  "Customer ID": "C1048",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation."
+ },
+ {
+  "Date": "16/09/2026",
+  "Customer ID": "C1006",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "16/09/2026",
+  "Customer ID": "C1389",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "17/09/2026",
+  "Customer ID": "C1355",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "17/09/2026",
+  "Customer ID": "C1076",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "17/09/2026",
+  "Customer ID": "C1008",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "SIM got blocked suddenly and the store keeps asking for the same documents again. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "17/09/2026",
+  "Customer ID": "C1026",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "18/09/2026",
+  "Customer ID": "C1159",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Offer expired the day before it was advertised to end."
+ },
+ {
+  "Date": "18/09/2026",
+  "Customer ID": "C1078",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted."
+ },
+ {
+  "Date": "18/09/2026",
+  "Customer ID": "C1068",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "18/09/2026",
+  "Customer ID": "C1276",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation."
+ },
+ {
+  "Date": "18/09/2026",
+  "Customer ID": "C1101",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "18/09/2026",
+  "Customer ID": "C1373",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "18/09/2026",
+  "Customer ID": "C1186",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "19/09/2026",
+  "Customer ID": "C1016",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "19/09/2026",
+  "Customer ID": "C1119",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "19/09/2026",
+  "Customer ID": "C1170",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Recharge failed but the money was deducted, still not refunded after 5 days."
+ },
+ {
+  "Date": "20/09/2026",
+  "Customer ID": "C1289",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "20/09/2026",
+  "Customer ID": "C1146",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "20/09/2026",
+  "Customer ID": "C1121",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Raised a complaint two weeks ago and still no response from customer service."
+ },
+ {
+  "Date": "20/09/2026",
+  "Customer ID": "C1225",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+ },
+ {
+  "Date": "21/09/2026",
+  "Customer ID": "C1023",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "21/09/2026",
+  "Customer ID": "C1017",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "21/09/2026",
+  "Customer ID": "C1093",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "21/09/2026",
+  "Customer ID": "C1236",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "21/09/2026",
+  "Customer ID": "C1367",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "21/09/2026",
+  "Customer ID": "C1071",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "21/09/2026",
+  "Customer ID": "C1015",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "22/09/2026",
+  "Customer ID": "C1235",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Offer expired the day before it was advertised to end. If this continues I will port out."
+ },
+ {
+  "Date": "22/09/2026",
+  "Customer ID": "C1224",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Raised a complaint two weeks ago and still no response from customer service. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "22/09/2026",
+  "Customer ID": "C1147",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "22/09/2026",
+  "Customer ID": "C1302",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "23/09/2026",
+  "Customer ID": "C1041",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible."
+ },
+ {
+  "Date": "23/09/2026",
+  "Customer ID": "C1095",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "24/09/2026",
+  "Customer ID": "C1133",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "No internet since morning, the line is down and support only gives a ticket number."
+ },
+ {
+  "Date": "24/09/2026",
+  "Customer ID": "C1149",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "24/09/2026",
+  "Customer ID": "C1262",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "24/09/2026",
+  "Customer ID": "C1337",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "24/09/2026",
+  "Customer ID": "C1058",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "24/09/2026",
+  "Customer ID": "C1385",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "24/09/2026",
+  "Customer ID": "C1404",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "25/09/2026",
+  "Customer ID": "C1030",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "25/09/2026",
+  "Customer ID": "C1306",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "25/09/2026",
+  "Customer ID": "C1249",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "25/09/2026",
+  "Customer ID": "C1089",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "25/09/2026",
+  "Customer ID": "C1155",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "26/09/2026",
+  "Customer ID": "C1349",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Porting request is taking forever and I get no information about the status. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "26/09/2026",
+  "Customer ID": "C1280",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "26/09/2026",
+  "Customer ID": "C1121",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "26/09/2026",
+  "Customer ID": "C1241",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "27/09/2026",
+  "Customer ID": "C1311",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "27/09/2026",
+  "Customer ID": "C1106",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "27/09/2026",
+  "Customer ID": "C1103",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Roaming charges were added even though I never left the city. If this continues I will port out."
+ },
+ {
+  "Date": "27/09/2026",
+  "Customer ID": "C1258",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "27/09/2026",
+  "Customer ID": "C1016",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+ },
+ {
+  "Date": "27/09/2026",
+  "Customer ID": "C1170",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "27/09/2026",
+  "Customer ID": "C1291",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "28/09/2026",
+  "Customer ID": "C1086",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Broadband has been down for three days and the technician did not come."
+ },
+ {
+  "Date": "28/09/2026",
+  "Customer ID": "C1328",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "28/09/2026",
+  "Customer ID": "C1086",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "28/09/2026",
+  "Customer ID": "C1017",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Plan validity was reduced without any notice, this is misleading."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1050",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1068",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1358",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1331",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1057",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1122",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Broadband has been down for three days and the technician did not come."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1047",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1065",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "SIM got blocked suddenly and the store keeps asking for the same documents again."
+ },
+ {
+  "Date": "29/09/2026",
+  "Customer ID": "C1123",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1092",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1231",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1260",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1044",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1150",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1282",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Offer expired the day before it was advertised to end. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1000",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "30/09/2026",
+  "Customer ID": "C1181",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "01/10/2026",
+  "Customer ID": "C1222",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "01/10/2026",
+  "Customer ID": "C1178",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "01/10/2026",
+  "Customer ID": "C1259",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "01/10/2026",
+  "Customer ID": "C1356",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "01/10/2026",
+  "Customer ID": "C1096",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "01/10/2026",
+  "Customer ID": "C1412",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "01/10/2026",
+  "Customer ID": "C1343",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "02/10/2026",
+  "Customer ID": "C1339",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "02/10/2026",
+  "Customer ID": "C1178",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "02/10/2026",
+  "Customer ID": "C1199",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Roaming charges were added even though I never left the city. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "02/10/2026",
+  "Customer ID": "C1047",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "02/10/2026",
+  "Customer ID": "C1205",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "02/10/2026",
+  "Customer ID": "C1187",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "03/10/2026",
+  "Customer ID": "C1153",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "03/10/2026",
+  "Customer ID": "C1229",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "03/10/2026",
+  "Customer ID": "C1165",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+ },
+ {
+  "Date": "03/10/2026",
+  "Customer ID": "C1179",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "03/10/2026",
+  "Customer ID": "C1117",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "03/10/2026",
+  "Customer ID": "C1087",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "04/10/2026",
+  "Customer ID": "C1391",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "04/10/2026",
+  "Customer ID": "C1327",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "05/10/2026",
+  "Customer ID": "C1160",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "05/10/2026",
+  "Customer ID": "C1089",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "06/10/2026",
+  "Customer ID": "C1003",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "06/10/2026",
+  "Customer ID": "C1165",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "My new SIM is still not activated after 4 days, KYC pending with no update."
+ },
+ {
+  "Date": "06/10/2026",
+  "Customer ID": "C1223",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "07/10/2026",
+  "Customer ID": "C1358",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Roaming charges were added even though I never left the city. If this continues I will port out."
+ },
+ {
+  "Date": "07/10/2026",
+  "Customer ID": "C1398",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "08/10/2026",
+  "Customer ID": "C1099",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "08/10/2026",
+  "Customer ID": "C1294",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "08/10/2026",
+  "Customer ID": "C1070",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+ },
+ {
+  "Date": "08/10/2026",
+  "Customer ID": "C1038",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "09/10/2026",
+  "Customer ID": "C1366",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "09/10/2026",
+  "Customer ID": "C1118",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Roaming charges were added even though I never left the city. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1281",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1135",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1046",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1187",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1183",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1382",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1036",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "10/10/2026",
+  "Customer ID": "C1135",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "11/10/2026",
+  "Customer ID": "C1247",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "11/10/2026",
+  "Customer ID": "C1154",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "11/10/2026",
+  "Customer ID": "C1201",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Roaming charges were added even though I never left the city."
+ },
+ {
+  "Date": "11/10/2026",
+  "Customer ID": "C1032",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "11/10/2026",
+  "Customer ID": "C1402",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "12/10/2026",
+  "Customer ID": "C1315",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "12/10/2026",
+  "Customer ID": "C1356",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "12/10/2026",
+  "Customer ID": "C1265",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "12/10/2026",
+  "Customer ID": "C1316",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "12/10/2026",
+  "Customer ID": "C1272",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Raised a complaint two weeks ago and still no response from customer service."
+ },
+ {
+  "Date": "12/10/2026",
+  "Customer ID": "C1105",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1331",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1017",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Plan validity was reduced without any notice, this is misleading."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1338",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1051",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "My new SIM is still not activated after 4 days, KYC pending with no update."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1376",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1332",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything. If this continues I will port out."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1030",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1291",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1089",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "13/10/2026",
+  "Customer ID": "C1153",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "14/10/2026",
+  "Customer ID": "C1166",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "15/10/2026",
+  "Customer ID": "C1140",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "15/10/2026",
+  "Customer ID": "C1111",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "15/10/2026",
+  "Customer ID": "C1411",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "16/10/2026",
+  "Customer ID": "C1065",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "16/10/2026",
+  "Customer ID": "C1294",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "16/10/2026",
+  "Customer ID": "C1269",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible."
+ },
+ {
+  "Date": "16/10/2026",
+  "Customer ID": "C1135",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "17/10/2026",
+  "Customer ID": "C1127",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "17/10/2026",
+  "Customer ID": "C1125",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "17/10/2026",
+  "Customer ID": "C1284",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "17/10/2026",
+  "Customer ID": "C1033",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "18/10/2026",
+  "Customer ID": "C1248",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "18/10/2026",
+  "Customer ID": "C1347",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "The cashback offer was not applied to my recharge even though I qualified."
+ },
+ {
+  "Date": "18/10/2026",
+  "Customer ID": "C1346",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "18/10/2026",
+  "Customer ID": "C1325",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "19/10/2026",
+  "Customer ID": "C1320",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "19/10/2026",
+  "Customer ID": "C1317",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted."
+ },
+ {
+  "Date": "19/10/2026",
+  "Customer ID": "C1199",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "19/10/2026",
+  "Customer ID": "C1353",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "19/10/2026",
+  "Customer ID": "C1165",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "19/10/2026",
+  "Customer ID": "C1349",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "19/10/2026",
+  "Customer ID": "C1088",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor. If this continues I will port out."
+ },
+ {
+  "Date": "20/10/2026",
+  "Customer ID": "C1420",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "20/10/2026",
+  "Customer ID": "C1323",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Offer expired the day before it was advertised to end."
+ },
+ {
+  "Date": "20/10/2026",
+  "Customer ID": "C1027",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Spam calls from your marketing team at night, this is harassment."
+ },
+ {
+  "Date": "20/10/2026",
+  "Customer ID": "C1038",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "20/10/2026",
+  "Customer ID": "C1307",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "20/10/2026",
+  "Customer ID": "C1046",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "20/10/2026",
+  "Customer ID": "C1009",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Roaming charges were added even though I never left the city. If this continues I will port out."
+ },
+ {
+  "Date": "21/10/2026",
+  "Customer ID": "C1083",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack. If this continues I will port out."
+ },
+ {
+  "Date": "21/10/2026",
+  "Customer ID": "C1207",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "21/10/2026",
+  "Customer ID": "C1030",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "21/10/2026",
+  "Customer ID": "C1016",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "21/10/2026",
+  "Customer ID": "C1094",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+ },
+ {
+  "Date": "21/10/2026",
+  "Customer ID": "C1212",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "22/10/2026",
+  "Customer ID": "C1030",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "22/10/2026",
+  "Customer ID": "C1225",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "22/10/2026",
+  "Customer ID": "C1088",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "No internet since morning, the line is down and support only gives a ticket number. If this continues I will port out."
+ },
+ {
+  "Date": "22/10/2026",
+  "Customer ID": "C1194",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Broadband has been down for three days and the technician did not come."
+ },
+ {
+  "Date": "22/10/2026",
+  "Customer ID": "C1008",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "22/10/2026",
+  "Customer ID": "C1069",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy. If this continues I will port out."
+ },
+ {
+  "Date": "23/10/2026",
+  "Customer ID": "C1419",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "23/10/2026",
+  "Customer ID": "C1115",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "23/10/2026",
+  "Customer ID": "C1122",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "23/10/2026",
+  "Customer ID": "C1339",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "23/10/2026",
+  "Customer ID": "C1193",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "23/10/2026",
+  "Customer ID": "C1328",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "VoLTE calls get cut off after 2 minutes every time."
+ },
+ {
+  "Date": "24/10/2026",
+  "Customer ID": "C1326",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "24/10/2026",
+  "Customer ID": "C1015",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "24/10/2026",
+  "Customer ID": "C1119",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Plan validity was reduced without any notice, this is misleading."
+ },
+ {
+  "Date": "24/10/2026",
+  "Customer ID": "C1006",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "VoLTE calls get cut off after 2 minutes every time. If this continues I will port out."
+ },
+ {
+  "Date": "24/10/2026",
+  "Customer ID": "C1411",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "24/10/2026",
+  "Customer ID": "C1291",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "VoLTE calls get cut off after 2 minutes every time."
+ },
+ {
+  "Date": "24/10/2026",
+  "Customer ID": "C1364",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "25/10/2026",
+  "Customer ID": "C1415",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "25/10/2026",
+  "Customer ID": "C1127",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "25/10/2026",
+  "Customer ID": "C1283",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "25/10/2026",
+  "Customer ID": "C1057",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "I cannot hear the other person half the time, call quality is terrible. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "25/10/2026",
+  "Customer ID": "C1022",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "25/10/2026",
+  "Customer ID": "C1296",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "25/10/2026",
+  "Customer ID": "C1181",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "26/10/2026",
+  "Customer ID": "C1094",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "27/10/2026",
+  "Customer ID": "C1404",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "SIM got blocked suddenly and the store keeps asking for the same documents again."
+ },
+ {
+  "Date": "27/10/2026",
+  "Customer ID": "C1414",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1363",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1204",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack. If this continues I will port out."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1263",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1181",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1171",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1109",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1316",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "28/10/2026",
+  "Customer ID": "C1354",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "29/10/2026",
+  "Customer ID": "C1343",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "29/10/2026",
+  "Customer ID": "C1316",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "30/10/2026",
+  "Customer ID": "C1259",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted."
+ },
+ {
+  "Date": "30/10/2026",
+  "Customer ID": "C1037",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "30/10/2026",
+  "Customer ID": "C1052",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "SIM got blocked suddenly and the store keeps asking for the same documents again."
+ },
+ {
+  "Date": "30/10/2026",
+  "Customer ID": "C1339",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1383",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1028",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "VoLTE calls get cut off after 2 minutes every time."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1082",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1013",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1185",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1024",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1184",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1326",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Porting request is taking forever and I get no information about the status."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1393",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "31/10/2026",
+  "Customer ID": "C1176",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+ },
+ {
+  "Date": "01/11/2026",
+  "Customer ID": "C1354",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "01/11/2026",
+  "Customer ID": "C1296",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "01/11/2026",
+  "Customer ID": "C1201",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "01/11/2026",
+  "Customer ID": "C1230",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1129",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1199",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1061",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1264",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1361",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1346",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1324",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Raised a complaint two weeks ago and still no response from customer service."
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1103",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "02/11/2026",
+  "Customer ID": "C1248",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "No internet since morning, the line is down and support only gives a ticket number."
+ },
+ {
+  "Date": "03/11/2026",
+  "Customer ID": "C1043",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "03/11/2026",
+  "Customer ID": "C1242",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "03/11/2026",
+  "Customer ID": "C1170",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "03/11/2026",
+  "Customer ID": "C1083",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "03/11/2026",
+  "Customer ID": "C1067",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "04/11/2026",
+  "Customer ID": "C1247",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "04/11/2026",
+  "Customer ID": "C1216",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Plan validity was reduced without any notice, this is misleading."
+ },
+ {
+  "Date": "04/11/2026",
+  "Customer ID": "C1127",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Plan validity was reduced without any notice, this is misleading."
+ },
+ {
+  "Date": "04/11/2026",
+  "Customer ID": "C1224",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "04/11/2026",
+  "Customer ID": "C1325",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Spam calls from your marketing team at night, this is harassment."
+ },
+ {
+  "Date": "05/11/2026",
+  "Customer ID": "C1227",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "VoLTE calls get cut off after 2 minutes every time."
+ },
+ {
+  "Date": "05/11/2026",
+  "Customer ID": "C1131",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "06/11/2026",
+  "Customer ID": "C1005",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Broadband has been down for three days and the technician did not come. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "06/11/2026",
+  "Customer ID": "C1415",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "06/11/2026",
+  "Customer ID": "C1259",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "VoLTE calls get cut off after 2 minutes every time."
+ },
+ {
+  "Date": "07/11/2026",
+  "Customer ID": "C1419",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "07/11/2026",
+  "Customer ID": "C1358",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "07/11/2026",
+  "Customer ID": "C1389",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "07/11/2026",
+  "Customer ID": "C1206",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "07/11/2026",
+  "Customer ID": "C1387",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "07/11/2026",
+  "Customer ID": "C1083",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+ },
+ {
+  "Date": "08/11/2026",
+  "Customer ID": "C1014",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "What is the process to upgrade my broadband plan?"
+ },
+ {
+  "Date": "08/11/2026",
+  "Customer ID": "C1290",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+ },
+ {
+  "Date": "08/11/2026",
+  "Customer ID": "C1273",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1311",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Bill amount is much higher than my plan, wrong bill and no explanation."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1335",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Tower near my office seems down again, no network all morning. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1128",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1052",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1238",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1323",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1103",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1257",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "09/11/2026",
+  "Customer ID": "C1000",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Dropped calls three times today while talking to a client, very unprofessional."
+ },
+ {
+  "Date": "10/11/2026",
+  "Customer ID": "C1388",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Dropped calls three times today while talking to a client, very unprofessional."
+ },
+ {
+  "Date": "10/11/2026",
+  "Customer ID": "C1195",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "10/11/2026",
+  "Customer ID": "C1034",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "10/11/2026",
+  "Customer ID": "C1086",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "10/11/2026",
+  "Customer ID": "C1370",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "10/11/2026",
+  "Customer ID": "C1319",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted."
+ },
+ {
+  "Date": "11/11/2026",
+  "Customer ID": "C1189",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+ },
+ {
+  "Date": "11/11/2026",
+  "Customer ID": "C1012",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "12/11/2026",
+  "Customer ID": "C1176",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "12/11/2026",
+  "Customer ID": "C1046",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "12/11/2026",
+  "Customer ID": "C1348",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Plan validity was reduced without any notice, this is misleading."
+ },
+ {
+  "Date": "12/11/2026",
+  "Customer ID": "C1274",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "13/11/2026",
+  "Customer ID": "C1114",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "13/11/2026",
+  "Customer ID": "C1287",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack. If this continues I will port out."
+ },
+ {
+  "Date": "13/11/2026",
+  "Customer ID": "C1328",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "13/11/2026",
+  "Customer ID": "C1003",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything."
+ },
+ {
+  "Date": "13/11/2026",
+  "Customer ID": "C1401",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "14/11/2026",
+  "Customer ID": "C1411",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "14/11/2026",
+  "Customer ID": "C1308",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Recharge failed but the money was deducted, still not refunded after 5 days."
+ },
+ {
+  "Date": "14/11/2026",
+  "Customer ID": "C1049",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "My new SIM is still not activated after 4 days, KYC pending with no update."
+ },
+ {
+  "Date": "14/11/2026",
+  "Customer ID": "C1244",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "No internet since morning, the line is down and support only gives a ticket number."
+ },
+ {
+  "Date": "14/11/2026",
+  "Customer ID": "C1254",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "14/11/2026",
+  "Customer ID": "C1265",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "14/11/2026",
+  "Customer ID": "C1181",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "15/11/2026",
+  "Customer ID": "C1011",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "15/11/2026",
+  "Customer ID": "C1113",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "15/11/2026",
+  "Customer ID": "C1267",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "15/11/2026",
+  "Customer ID": "C1121",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "15/11/2026",
+  "Customer ID": "C1320",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "15/11/2026",
+  "Customer ID": "C1344",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "16/11/2026",
+  "Customer ID": "C1098",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1040",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1163",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1292",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1307",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1264",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1403",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1167",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1081",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Raised a complaint two weeks ago and still no response from customer service."
+ },
+ {
+  "Date": "17/11/2026",
+  "Customer ID": "C1351",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "18/11/2026",
+  "Customer ID": "C1402",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "18/11/2026",
+  "Customer ID": "C1103",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "VoLTE calls get cut off after 2 minutes every time. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "18/11/2026",
+  "Customer ID": "C1102",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "19/11/2026",
+  "Customer ID": "C1361",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Tower near my office seems down again, no network all morning."
+ },
+ {
+  "Date": "19/11/2026",
+  "Customer ID": "C1140",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "19/11/2026",
+  "Customer ID": "C1171",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "No internet since morning, the line is down and support only gives a ticket number."
+ },
+ {
+  "Date": "19/11/2026",
+  "Customer ID": "C1389",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "19/11/2026",
+  "Customer ID": "C1185",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "20/11/2026",
+  "Customer ID": "C1075",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "20/11/2026",
+  "Customer ID": "C1163",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "20/11/2026",
+  "Customer ID": "C1042",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "20/11/2026",
+  "Customer ID": "C1287",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "20/11/2026",
+  "Customer ID": "C1200",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "20/11/2026",
+  "Customer ID": "C1130",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Tower near my office seems down again, no network all morning. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "20/11/2026",
+  "Customer ID": "C1161",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "21/11/2026",
+  "Customer ID": "C1407",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "21/11/2026",
+  "Customer ID": "C1001",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "22/11/2026",
+  "Customer ID": "C1290",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "22/11/2026",
+  "Customer ID": "C1089",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "22/11/2026",
+  "Customer ID": "C1299",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Offer expired the day before it was advertised to end."
+ },
+ {
+  "Date": "22/11/2026",
+  "Customer ID": "C1160",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "22/11/2026",
+  "Customer ID": "C1131",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "I recharged 399 but the pack was not activated and the balance got deducted."
+ },
+ {
+  "Date": "23/11/2026",
+  "Customer ID": "C1342",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "23/11/2026",
+  "Customer ID": "C1250",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Too many promotional calls and SMS every day even though DND is on."
+ },
+ {
+  "Date": "23/11/2026",
+  "Customer ID": "C1405",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "23/11/2026",
+  "Customer ID": "C1256",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "23/11/2026",
+  "Customer ID": "C1247",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "24/11/2026",
+  "Customer ID": "C1375",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+ },
+ {
+  "Date": "24/11/2026",
+  "Customer ID": "C1001",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "24/11/2026",
+  "Customer ID": "C1089",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "24/11/2026",
+  "Customer ID": "C1192",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "24/11/2026",
+  "Customer ID": "C1168",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "25/11/2026",
+  "Customer ID": "C1038",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "25/11/2026",
+  "Customer ID": "C1364",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Chat support just sends copy paste answers and closes my ticket without fixing anything. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "25/11/2026",
+  "Customer ID": "C1187",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "25/11/2026",
+  "Customer ID": "C1127",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "25/11/2026",
+  "Customer ID": "C1309",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Data speed was good last month but now it is extremely slow and laggy."
+ },
+ {
+  "Date": "26/11/2026",
+  "Customer ID": "C1013",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "26/11/2026",
+  "Customer ID": "C1075",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed."
+ },
+ {
+  "Date": "26/11/2026",
+  "Customer ID": "C1213",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "26/11/2026",
+  "Customer ID": "C1110",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "26/11/2026",
+  "Customer ID": "C1124",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "26/11/2026",
+  "Customer ID": "C1332",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+ },
+ {
+  "Date": "26/11/2026",
+  "Customer ID": "C1382",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "27/11/2026",
+  "Customer ID": "C1348",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "27/11/2026",
+  "Customer ID": "C1157",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "27/11/2026",
+  "Customer ID": "C1325",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Dropped calls three times today while talking to a client, very unprofessional."
+ },
+ {
+  "Date": "27/11/2026",
+  "Customer ID": "C1191",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Spam calls from your marketing team at night, this is harassment."
+ },
+ {
+  "Date": "27/11/2026",
+  "Customer ID": "C1164",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "28/11/2026",
+  "Customer ID": "C1267",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 1,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1319",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1135",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1026",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1164",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "Raised a complaint two weeks ago and still no response from customer service."
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1336",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1230",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1158",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "Broadband has been down for three days and the technician did not come. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "29/11/2026",
+  "Customer ID": "C1168",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "30/11/2026",
+  "Customer ID": "C1005",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "30/11/2026",
+  "Customer ID": "C1263",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+ },
+ {
+  "Date": "30/11/2026",
+  "Customer ID": "C1391",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Signal drops to zero every evening near the market. Network issue is not being fixed. Considering a competitor now, fed up with this."
+ },
+ {
+  "Date": "30/11/2026",
+  "Customer ID": "C1197",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1215",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1186",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1307",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1142",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1321",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1295",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Fibre installation was delayed by two weeks and nobody informed me."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1306",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1351",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "01/12/2026",
+  "Customer ID": "C1124",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1330",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1394",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Smooth recharge process and the plan is affordable, good value for money."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1171",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "Need an invoice copy for last month."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1181",
+  "Region": "Central",
+  "Plan": "Broadband",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1249",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 2,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1237",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1021",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Recharge failed but the money was deducted, still not refunded after 5 days. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1304",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1265",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "I was charged twice for the same plan this month. Please refund the double charge."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1261",
+  "Region": "Central",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "02/12/2026",
+  "Customer ID": "C1344",
+  "Region": "West",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "03/12/2026",
+  "Customer ID": "C1124",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Fibre installation was quick and the technician was professional."
+ },
+ {
+  "Date": "03/12/2026",
+  "Customer ID": "C1276",
+  "Region": "West",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Calls keep dropping in the middle of conversations, voice is breaking all the time."
+ },
+ {
+  "Date": "03/12/2026",
+  "Customer ID": "C1110",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "03/12/2026",
+  "Customer ID": "C1030",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ },
+ {
+  "Date": "04/12/2026",
+  "Customer ID": "C1274",
+  "Region": "North",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Internet speed is very slow after 7 pm, videos keep buffering."
+ },
+ {
+  "Date": "04/12/2026",
+  "Customer ID": "C1015",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Email",
+  "Rating": 2,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "04/12/2026",
+  "Customer ID": "C1203",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 3,
+  "Feedback": "My new SIM is still not activated after 4 days, KYC pending with no update."
+ },
+ {
+  "Date": "04/12/2026",
+  "Customer ID": "C1155",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "04/12/2026",
+  "Customer ID": "C1165",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "05/12/2026",
+  "Customer ID": "C1408",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 4,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "05/12/2026",
+  "Customer ID": "C1243",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "Broadband has been down for three days and the technician did not come. If this continues I will port out."
+ },
+ {
+  "Date": "05/12/2026",
+  "Customer ID": "C1054",
+  "Region": "North",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "05/12/2026",
+  "Customer ID": "C1070",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained. I am thinking of switching to another provider."
+ },
+ {
+  "Date": "05/12/2026",
+  "Customer ID": "C1012",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "06/12/2026",
+  "Customer ID": "C1040",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Can I get a new SIM for my second number?"
+ },
+ {
+  "Date": "06/12/2026",
+  "Customer ID": "C1226",
+  "Region": "East",
+  "Plan": "Broadband",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "06/12/2026",
+  "Customer ID": "C1024",
+  "Region": "South",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 5,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "06/12/2026",
+  "Customer ID": "C1298",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "06/12/2026",
+  "Customer ID": "C1208",
+  "Region": "East",
+  "Plan": "Postpaid",
+  "Channel": "Store",
+  "Rating": 2,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1079",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 1,
+  "Feedback": "My data pack expired early and the benefits were not credited."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1100",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "Broadband has been down for three days and the technician did not come."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1377",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 4,
+  "Feedback": "Network coverage is excellent and the 5G speed is great, very satisfied."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1261",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Website",
+  "Rating": 4,
+  "Feedback": "Calls are clear and the signal is stable even indoors, happy with the service."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1284",
+  "Region": "Central",
+  "Plan": "Postpaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor. This is the last straw, I will cancel my connection."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1338",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1181",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 5,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "07/12/2026",
+  "Customer ID": "C1273",
+  "Region": "North",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 4,
+  "Feedback": "The app is easy to use and I get instant alerts, highly recommend."
+ },
+ {
+  "Date": "08/12/2026",
+  "Customer ID": "C1228",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 1,
+  "Feedback": "4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+ },
+ {
+  "Date": "08/12/2026",
+  "Customer ID": "C1198",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "App",
+  "Rating": 5,
+  "Feedback": "Support team replied within an hour and fixed my SIM problem, thank you so much."
+ },
+ {
+  "Date": "08/12/2026",
+  "Customer ID": "C1116",
+  "Region": "South",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "08/12/2026",
+  "Customer ID": "C1091",
+  "Region": "Central",
+  "Plan": "Enterprise",
+  "Channel": "Store",
+  "Rating": 3,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "08/12/2026",
+  "Customer ID": "C1176",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "Recharge failed but the money was deducted, still not refunded after 5 days."
+ },
+ {
+  "Date": "09/12/2026",
+  "Customer ID": "C1382",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Call Centre",
+  "Rating": 3,
+  "Feedback": "I would like to change my billing address."
+ },
+ {
+  "Date": "09/12/2026",
+  "Customer ID": "C1111",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 4,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "09/12/2026",
+  "Customer ID": "C1043",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 2,
+  "Feedback": "Speed drops badly after the daily limit, fair usage policy was never explained."
+ },
+ {
+  "Date": "09/12/2026",
+  "Customer ID": "C1085",
+  "Region": "East",
+  "Plan": "Enterprise",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "Support agent was rude and kept me on hold for 40 minutes."
+ },
+ {
+  "Date": "09/12/2026",
+  "Customer ID": "C1162",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "App",
+  "Rating": 3,
+  "Feedback": "Please tell me how to activate international roaming."
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1271",
+  "Region": "South",
+  "Plan": "Postpaid",
+  "Channel": "Call Centre",
+  "Rating": 2,
+  "Feedback": "I called customer care four times, nobody solved my problem and no one called back."
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1389",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Call Centre",
+  "Rating": 1,
+  "Feedback": "The network is very poor in our area, I get no coverage on the 3rd floor. If this continues I will port out."
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1119",
+  "Region": "West",
+  "Plan": "Postpaid",
+  "Channel": "Social Media",
+  "Rating": 3,
+  "Feedback": "How can I check my current plan validity?"
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1039",
+  "Region": "North",
+  "Plan": "Enterprise",
+  "Channel": "Website",
+  "Rating": 2,
+  "Feedback": "Router keeps disconnecting every hour, engineer visits did not help."
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1165",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Store",
+  "Rating": 5,
+  "Feedback": "Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1318",
+  "Region": "West",
+  "Plan": "Prepaid",
+  "Channel": "Social Media",
+  "Rating": 1,
+  "Feedback": "The cashback offer was not applied to my recharge even though I qualified."
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1089",
+  "Region": "East",
+  "Plan": "Prepaid",
+  "Channel": "Email",
+  "Rating": 1,
+  "Feedback": "No signal at my home since last week, calls and data both fail indoors."
+ },
+ {
+  "Date": "10/12/2026",
+  "Customer ID": "C1101",
+  "Region": "South",
+  "Plan": "Broadband",
+  "Channel": "Website",
+  "Rating": 5,
+  "Feedback": "Great offers on the new plan, I saved a lot this month."
+ }
+]

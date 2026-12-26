@@ -1,0 +1,39 @@
+# Optional infrastructure for CX AI. The app runs without any of this (SQLite + in-memory defaults).
+#   docker compose up -d                 # PostgreSQL + Redis
+#   docker compose --profile ai up -d    # + ChromaDB + Ollama (vector search / Llama answers)
+# Then point backend/.env at them (DATABASE_URL, REDIS_URL, RAG_USE_VECTOR_DB, USE_OLLAMA ...).
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: cxai_user
+      POSTGRES_PASSWORD: cxai_pass
+      POSTGRES_DB: cxai_db
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cxai_user -d cxai_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+
+  chroma:
+    profiles: ["ai"]
+    image: chromadb/chroma:0.5.3
+    ports: ["8000:8000"]
+    volumes: ["chromadata:/chroma/chroma"]
+
+  ollama:
+    profiles: ["ai"]
+    image: ollama/ollama:latest
+    ports: ["11434:11434"]
+    volumes: ["ollamadata:/root/.ollama"]
+
+volumes:
+  pgdata:
+  chromadata:
+  ollamadata:

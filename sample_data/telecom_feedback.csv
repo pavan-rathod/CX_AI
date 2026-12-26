@@ -1,0 +1,601 @@
+Date,Customer ID,Region,Plan,Channel,Rating,Feedback
+13/08/2026,C1340,South,Broadband,Call Centre,1,Porting request is taking forever and I get no information about the status.
+13/08/2026,C1228,North,Enterprise,Store,2,My data pack expired early and the benefits were not credited.
+13/08/2026,C1211,Central,Enterprise,Website,1,"I cannot hear the other person half the time, call quality is terrible."
+13/08/2026,C1091,East,Prepaid,Call Centre,4,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+13/08/2026,C1270,South,Enterprise,App,2,Signal drops to zero every evening near the market. Network issue is not being fixed.
+14/08/2026,C1039,South,Prepaid,Website,2,Data speed was good last month but now it is extremely slow and laggy.
+14/08/2026,C1271,East,Enterprise,App,1,"Bill amount is much higher than my plan, wrong bill and no explanation."
+14/08/2026,C1150,North,Broadband,Website,4,"Smooth recharge process and the plan is affordable, good value for money."
+14/08/2026,C1067,East,Enterprise,App,4,Need an invoice copy for last month.
+14/08/2026,C1259,North,Prepaid,Email,3,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+14/08/2026,C1073,South,Prepaid,Social Media,1,Broadband has been down for three days and the technician did not come.
+14/08/2026,C1409,North,Postpaid,Email,3,My data pack expired early and the benefits were not credited.
+15/08/2026,C1357,East,Postpaid,Social Media,2,"Tower near my office seems down again, no network all morning."
+15/08/2026,C1018,Central,Prepaid,Website,1,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+16/08/2026,C1310,West,Broadband,Store,1,My data pack expired early and the benefits were not credited. If this continues I will port out.
+16/08/2026,C1292,South,Postpaid,App,3,SIM got blocked suddenly and the store keeps asking for the same documents again.
+16/08/2026,C1393,North,Broadband,Email,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+16/08/2026,C1416,West,Postpaid,Website,5,"Smooth recharge process and the plan is affordable, good value for money."
+17/08/2026,C1342,West,Postpaid,Store,3,Need an invoice copy for last month.
+17/08/2026,C1343,Central,Broadband,Call Centre,2,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+17/08/2026,C1386,Central,Prepaid,App,1,Roaming charges were added even though I never left the city. If this continues I will port out.
+17/08/2026,C1345,North,Prepaid,Website,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+17/08/2026,C1406,East,Broadband,Call Centre,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+17/08/2026,C1215,East,Prepaid,Email,5,"Smooth recharge process and the plan is affordable, good value for money."
+18/08/2026,C1285,South,Prepaid,App,2,"I called customer care four times, nobody solved my problem and no one called back."
+18/08/2026,C1259,Central,Broadband,Social Media,2,"Chat support just sends copy paste answers and closes my ticket without fixing anything. This is the last straw, I will cancel my connection."
+18/08/2026,C1128,East,Prepaid,Social Media,4,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+18/08/2026,C1122,South,Enterprise,Email,1,"Recharge failed but the money was deducted, still not refunded after 5 days."
+18/08/2026,C1103,Central,Prepaid,Social Media,5,"The app is easy to use and I get instant alerts, highly recommend."
+18/08/2026,C1224,West,Broadband,App,2,Fibre installation was delayed by two weeks and nobody informed me. I am thinking of switching to another provider.
+19/08/2026,C1249,South,Enterprise,Call Centre,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+19/08/2026,C1028,East,Prepaid,Store,3,"The network is very poor in our area, I get no coverage on the 3rd floor."
+19/08/2026,C1145,South,Enterprise,Social Media,5,"The app is easy to use and I get instant alerts, highly recommend."
+19/08/2026,C1397,Central,Postpaid,Email,4,Need an invoice copy for last month.
+19/08/2026,C1171,South,Enterprise,Call Centre,1,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+20/08/2026,C1135,North,Broadband,Store,5,"Great offers on the new plan, I saved a lot this month."
+20/08/2026,C1247,North,Prepaid,Email,1,My data pack expired early and the benefits were not credited.
+21/08/2026,C1132,South,Postpaid,App,1,"I cannot hear the other person half the time, call quality is terrible."
+21/08/2026,C1087,East,Enterprise,App,3,Need an invoice copy for last month.
+21/08/2026,C1138,West,Enterprise,Social Media,5,"The app is easy to use and I get instant alerts, highly recommend."
+21/08/2026,C1095,North,Postpaid,Social Media,3,Support agent was rude and kept me on hold for 40 minutes.
+21/08/2026,C1219,Central,Prepaid,Call Centre,4,Fibre installation was quick and the technician was professional.
+22/08/2026,C1321,East,Postpaid,Social Media,3,What is the process to upgrade my broadband plan?
+22/08/2026,C1114,East,Prepaid,Call Centre,3,Data speed was good last month but now it is extremely slow and laggy.
+22/08/2026,C1082,East,Postpaid,Email,1,"Tower near my office seems down again, no network all morning."
+22/08/2026,C1387,North,Prepaid,Social Media,3,Roaming charges were added even though I never left the city.
+23/08/2026,C1351,North,Prepaid,Call Centre,1,Fibre installation was delayed by two weeks and nobody informed me.
+23/08/2026,C1137,South,Prepaid,Email,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+24/08/2026,C1279,North,Prepaid,Store,3,"I called customer care four times, nobody solved my problem and no one called back."
+25/08/2026,C1083,South,Prepaid,App,5,Fibre installation was quick and the technician was professional.
+25/08/2026,C1298,North,Broadband,App,1,Raised a complaint two weeks ago and still no response from customer service.
+25/08/2026,C1254,Central,Postpaid,Email,2,"Internet speed is very slow after 7 pm, videos keep buffering. This is the last straw, I will cancel my connection."
+25/08/2026,C1081,North,Prepaid,Call Centre,5,"Great offers on the new plan, I saved a lot this month."
+25/08/2026,C1214,East,Enterprise,Email,2,"Internet speed is very slow after 7 pm, videos keep buffering."
+26/08/2026,C1064,Central,Postpaid,Email,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+26/08/2026,C1051,East,Prepaid,Website,2,Porting request is taking forever and I get no information about the status.
+26/08/2026,C1348,East,Prepaid,Store,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+26/08/2026,C1313,Central,Enterprise,Call Centre,1,Support agent was rude and kept me on hold for 40 minutes.
+26/08/2026,C1106,South,Prepaid,Social Media,4,"The app is easy to use and I get instant alerts, highly recommend."
+27/08/2026,C1265,Central,Broadband,Store,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+27/08/2026,C1252,West,Enterprise,Email,3,"Dropped calls three times today while talking to a client, very unprofessional."
+27/08/2026,C1420,East,Postpaid,App,5,Fibre installation was quick and the technician was professional.
+27/08/2026,C1128,North,Broadband,Social Media,3,"No internet since morning, the line is down and support only gives a ticket number. If this continues I will port out."
+28/08/2026,C1248,Central,Broadband,App,5,"The app is easy to use and I get instant alerts, highly recommend."
+28/08/2026,C1251,East,Postpaid,Social Media,1,"No signal at my home since last week, calls and data both fail indoors. Considering a competitor now, fed up with this."
+28/08/2026,C1287,South,Postpaid,Social Media,3,"My new SIM is still not activated after 4 days, KYC pending with no update."
+28/08/2026,C1133,North,Prepaid,App,3,Can I get a new SIM for my second number?
+28/08/2026,C1093,East,Broadband,App,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+28/08/2026,C1006,East,Broadband,Email,1,Data speed was good last month but now it is extremely slow and laggy.
+29/08/2026,C1106,South,Postpaid,Email,2,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+29/08/2026,C1409,East,Enterprise,App,1,Offer expired the day before it was advertised to end.
+29/08/2026,C1349,North,Postpaid,App,2,"Speed drops badly after the daily limit, fair usage policy was never explained. If this continues I will port out."
+29/08/2026,C1213,East,Broadband,Website,3,"Chat support just sends copy paste answers and closes my ticket without fixing anything. This is the last straw, I will cancel my connection."
+29/08/2026,C1189,West,Prepaid,Website,5,"Smooth recharge process and the plan is affordable, good value for money."
+29/08/2026,C1251,East,Enterprise,Social Media,5,"Smooth recharge process and the plan is affordable, good value for money."
+30/08/2026,C1091,North,Prepaid,Social Media,5,"The app is easy to use and I get instant alerts, highly recommend."
+30/08/2026,C1323,South,Broadband,Social Media,1,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+30/08/2026,C1250,West,Broadband,Email,3,Signal drops to zero every evening near the market. Network issue is not being fixed.
+30/08/2026,C1172,West,Prepaid,Email,1,"Tower near my office seems down again, no network all morning."
+30/08/2026,C1045,East,Broadband,Email,4,"The app is easy to use and I get instant alerts, highly recommend."
+31/08/2026,C1352,East,Prepaid,Store,2,My data pack expired early and the benefits were not credited.
+31/08/2026,C1204,North,Broadband,Call Centre,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+31/08/2026,C1351,North,Enterprise,App,1,"I cannot hear the other person half the time, call quality is terrible."
+31/08/2026,C1242,North,Prepaid,Store,2,Porting request is taking forever and I get no information about the status.
+31/08/2026,C1032,West,Prepaid,Social Media,3,"Internet speed is very slow after 7 pm, videos keep buffering."
+31/08/2026,C1289,Central,Postpaid,Call Centre,2,"The network is very poor in our area, I get no coverage on the 3rd floor. If this continues I will port out."
+31/08/2026,C1128,East,Enterprise,Call Centre,4,Need an invoice copy for last month.
+01/09/2026,C1265,South,Postpaid,Social Media,5,"The app is easy to use and I get instant alerts, highly recommend."
+01/09/2026,C1358,North,Postpaid,Call Centre,3,Too many promotional calls and SMS every day even though DND is on.
+01/09/2026,C1165,South,Prepaid,Email,5,Fibre installation was quick and the technician was professional.
+01/09/2026,C1012,North,Broadband,Email,3,Broadband has been down for three days and the technician did not come.
+01/09/2026,C1334,Central,Broadband,App,3,Signal drops to zero every evening near the market. Network issue is not being fixed.
+02/09/2026,C1337,South,Broadband,Call Centre,1,Fibre installation was delayed by two weeks and nobody informed me.
+02/09/2026,C1235,Central,Prepaid,Social Media,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+02/09/2026,C1162,West,Enterprise,Email,3,How can I check my current plan validity?
+02/09/2026,C1344,East,Enterprise,Social Media,4,I would like to change my billing address.
+02/09/2026,C1194,West,Postpaid,Social Media,2,"The network is very poor in our area, I get no coverage on the 3rd floor."
+03/09/2026,C1390,North,Enterprise,Store,3,"I called customer care four times, nobody solved my problem and no one called back. Considering a competitor now, fed up with this."
+03/09/2026,C1337,East,Postpaid,Store,2,Signal drops to zero every evening near the market. Network issue is not being fixed.
+03/09/2026,C1381,West,Postpaid,Email,4,Fibre installation was quick and the technician was professional.
+03/09/2026,C1187,South,Broadband,App,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+04/09/2026,C1219,East,Enterprise,Call Centre,3,I was charged twice for the same plan this month. Please refund the double charge.
+04/09/2026,C1329,West,Postpaid,Website,1,SIM got blocked suddenly and the store keeps asking for the same documents again.
+04/09/2026,C1215,North,Broadband,Website,2,Data speed was good last month but now it is extremely slow and laggy. I am thinking of switching to another provider.
+04/09/2026,C1129,Central,Postpaid,Social Media,3,Fibre installation was delayed by two weeks and nobody informed me.
+04/09/2026,C1003,East,Postpaid,Social Media,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+05/09/2026,C1262,North,Broadband,App,3,What is the process to upgrade my broadband plan?
+05/09/2026,C1262,East,Enterprise,Store,1,"I called customer care four times, nobody solved my problem and no one called back. I am thinking of switching to another provider."
+06/09/2026,C1372,Central,Broadband,Social Media,2,Fibre installation was delayed by two weeks and nobody informed me.
+06/09/2026,C1097,East,Broadband,App,5,"Great offers on the new plan, I saved a lot this month."
+06/09/2026,C1272,East,Enterprise,Social Media,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+06/09/2026,C1140,West,Broadband,Call Centre,4,"Great offers on the new plan, I saved a lot this month."
+06/09/2026,C1119,East,Postpaid,App,2,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+07/09/2026,C1172,North,Postpaid,Website,5,"Smooth recharge process and the plan is affordable, good value for money."
+07/09/2026,C1052,West,Broadband,Website,5,"Smooth recharge process and the plan is affordable, good value for money."
+07/09/2026,C1116,North,Broadband,Website,4,"Smooth recharge process and the plan is affordable, good value for money."
+07/09/2026,C1361,Central,Broadband,Website,2,Signal drops to zero every evening near the market. Network issue is not being fixed.
+07/09/2026,C1014,South,Postpaid,Website,4,I would like to change my billing address.
+07/09/2026,C1109,Central,Enterprise,Website,3,Please tell me how to activate international roaming.
+07/09/2026,C1074,North,Postpaid,Social Media,5,"Smooth recharge process and the plan is affordable, good value for money."
+07/09/2026,C1057,East,Enterprise,Website,1,"I cannot hear the other person half the time, call quality is terrible."
+08/09/2026,C1408,Central,Postpaid,Store,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+08/09/2026,C1280,South,Prepaid,Email,2,"Speed drops badly after the daily limit, fair usage policy was never explained. I am thinking of switching to another provider."
+08/09/2026,C1024,North,Prepaid,Call Centre,1,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+08/09/2026,C1272,West,Postpaid,Call Centre,3,How can I check my current plan validity?
+08/09/2026,C1346,West,Enterprise,Social Media,1,"Bill amount is much higher than my plan, wrong bill and no explanation."
+08/09/2026,C1194,South,Prepaid,Social Media,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+09/09/2026,C1063,West,Broadband,Email,2,"No signal at my home since last week, calls and data both fail indoors. This is the last straw, I will cancel my connection."
+09/09/2026,C1311,Central,Enterprise,Store,2,"Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+09/09/2026,C1073,East,Prepaid,App,3,Need an invoice copy for last month.
+09/09/2026,C1118,South,Broadband,Email,3,"Router keeps disconnecting every hour, engineer visits did not help."
+09/09/2026,C1272,North,Prepaid,Social Media,1,"Spam calls from your marketing team at night, this is harassment. I am thinking of switching to another provider."
+10/09/2026,C1254,West,Enterprise,Email,3,What is the process to upgrade my broadband plan?
+10/09/2026,C1164,Central,Postpaid,Email,1,Support agent was rude and kept me on hold for 40 minutes.
+10/09/2026,C1410,North,Broadband,Store,2,"Internet speed is very slow after 7 pm, videos keep buffering."
+10/09/2026,C1140,North,Postpaid,Call Centre,3,Roaming charges were added even though I never left the city.
+10/09/2026,C1316,North,Postpaid,Social Media,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+11/09/2026,C1311,West,Postpaid,Social Media,1,Support agent was rude and kept me on hold for 40 minutes.
+11/09/2026,C1357,South,Prepaid,Store,5,"Smooth recharge process and the plan is affordable, good value for money."
+11/09/2026,C1233,Central,Postpaid,Email,3,Please tell me how to activate international roaming.
+11/09/2026,C1021,West,Enterprise,Call Centre,3,Can I get a new SIM for my second number?
+12/09/2026,C1188,East,Postpaid,App,1,"Tower near my office seems down again, no network all morning."
+12/09/2026,C1331,South,Postpaid,App,3,"Plan validity was reduced without any notice, this is misleading."
+13/09/2026,C1200,Central,Prepaid,Social Media,4,Can I get a new SIM for my second number?
+13/09/2026,C1265,Central,Prepaid,Store,1,I recharged 399 but the pack was not activated and the balance got deducted.
+13/09/2026,C1041,Central,Broadband,Social Media,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+13/09/2026,C1027,South,Postpaid,Email,1,"Router keeps disconnecting every hour, engineer visits did not help."
+13/09/2026,C1165,East,Prepaid,Social Media,2,"No signal at my home since last week, calls and data both fail indoors. This is the last straw, I will cancel my connection."
+13/09/2026,C1145,South,Enterprise,Store,1,Fibre installation was delayed by two weeks and nobody informed me.
+13/09/2026,C1415,North,Broadband,Email,1,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+13/09/2026,C1173,West,Prepaid,Social Media,3,How can I check my current plan validity?
+13/09/2026,C1354,West,Postpaid,Email,1,Data speed was good last month but now it is extremely slow and laggy.
+13/09/2026,C1038,West,Enterprise,Call Centre,4,Need an invoice copy for last month.
+13/09/2026,C1366,North,Postpaid,Call Centre,2,"My new SIM is still not activated after 4 days, KYC pending with no update."
+13/09/2026,C1202,East,Enterprise,Call Centre,3,Please tell me how to activate international roaming.
+14/09/2026,C1139,East,Prepaid,Store,1,"Dropped calls three times today while talking to a client, very unprofessional."
+16/09/2026,C1101,West,Broadband,Call Centre,2,"No internet since morning, the line is down and support only gives a ticket number."
+16/09/2026,C1048,East,Postpaid,Website,2,"Bill amount is much higher than my plan, wrong bill and no explanation."
+16/09/2026,C1006,South,Enterprise,Social Media,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+16/09/2026,C1389,West,Postpaid,Store,4,Need an invoice copy for last month.
+17/09/2026,C1355,North,Prepaid,Store,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+17/09/2026,C1076,North,Broadband,App,3,What is the process to upgrade my broadband plan?
+17/09/2026,C1008,South,Postpaid,Website,1,"SIM got blocked suddenly and the store keeps asking for the same documents again. Considering a competitor now, fed up with this."
+17/09/2026,C1026,North,Broadband,Social Media,3,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+18/09/2026,C1159,South,Enterprise,Website,1,Offer expired the day before it was advertised to end.
+18/09/2026,C1078,East,Broadband,Social Media,1,I recharged 399 but the pack was not activated and the balance got deducted.
+18/09/2026,C1068,East,Postpaid,Website,2,"I called customer care four times, nobody solved my problem and no one called back."
+18/09/2026,C1276,West,Broadband,Store,1,"Bill amount is much higher than my plan, wrong bill and no explanation."
+18/09/2026,C1101,North,Prepaid,Email,5,"The app is easy to use and I get instant alerts, highly recommend."
+18/09/2026,C1373,Central,Postpaid,Website,1,"Tower near my office seems down again, no network all morning."
+18/09/2026,C1186,North,Postpaid,App,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+19/09/2026,C1016,West,Enterprise,Email,3,How can I check my current plan validity?
+19/09/2026,C1119,West,Prepaid,Store,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+19/09/2026,C1170,South,Enterprise,Social Media,2,"Recharge failed but the money was deducted, still not refunded after 5 days."
+20/09/2026,C1289,South,Enterprise,Store,3,What is the process to upgrade my broadband plan?
+20/09/2026,C1146,North,Enterprise,Store,2,"No signal at my home since last week, calls and data both fail indoors."
+20/09/2026,C1121,West,Postpaid,Store,3,Raised a complaint two weeks ago and still no response from customer service.
+20/09/2026,C1225,South,Prepaid,Call Centre,1,"Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+21/09/2026,C1023,Central,Prepaid,Store,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+21/09/2026,C1017,West,Postpaid,Website,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+21/09/2026,C1093,South,Broadband,Social Media,3,"Tower near my office seems down again, no network all morning."
+21/09/2026,C1236,East,Broadband,App,2,"Router keeps disconnecting every hour, engineer visits did not help."
+21/09/2026,C1367,Central,Enterprise,Social Media,4,Fibre installation was quick and the technician was professional.
+21/09/2026,C1071,North,Broadband,App,1,"Tower near my office seems down again, no network all morning. I am thinking of switching to another provider."
+21/09/2026,C1015,South,Broadband,Email,2,"The network is very poor in our area, I get no coverage on the 3rd floor."
+22/09/2026,C1235,North,Postpaid,App,2,Offer expired the day before it was advertised to end. If this continues I will port out.
+22/09/2026,C1224,South,Prepaid,Email,1,"Raised a complaint two weeks ago and still no response from customer service. This is the last straw, I will cancel my connection."
+22/09/2026,C1147,East,Prepaid,Store,1,"No signal at my home since last week, calls and data both fail indoors."
+22/09/2026,C1302,East,Broadband,Social Media,1,"I called customer care four times, nobody solved my problem and no one called back."
+23/09/2026,C1041,North,Enterprise,App,2,"I cannot hear the other person half the time, call quality is terrible."
+23/09/2026,C1095,East,Enterprise,Social Media,4,"The app is easy to use and I get instant alerts, highly recommend."
+24/09/2026,C1133,North,Prepaid,App,1,"No internet since morning, the line is down and support only gives a ticket number."
+24/09/2026,C1149,North,Enterprise,Social Media,5,Fibre installation was quick and the technician was professional.
+24/09/2026,C1262,Central,Postpaid,Call Centre,4,How can I check my current plan validity?
+24/09/2026,C1337,Central,Prepaid,App,4,"Calls are clear and the signal is stable even indoors, happy with the service."
+24/09/2026,C1058,North,Prepaid,Website,2,Data speed was good last month but now it is extremely slow and laggy.
+24/09/2026,C1385,East,Broadband,Call Centre,3,Need an invoice copy for last month.
+24/09/2026,C1404,West,Prepaid,Email,2,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+25/09/2026,C1030,South,Enterprise,App,3,Too many promotional calls and SMS every day even though DND is on.
+25/09/2026,C1306,Central,Broadband,Call Centre,1,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. This is the last straw, I will cancel my connection."
+25/09/2026,C1249,South,Enterprise,Website,1,Signal drops to zero every evening near the market. Network issue is not being fixed. I am thinking of switching to another provider.
+25/09/2026,C1089,Central,Prepaid,Call Centre,3,"Internet speed is very slow after 7 pm, videos keep buffering."
+25/09/2026,C1155,West,Prepaid,Social Media,1,"Tower near my office seems down again, no network all morning."
+26/09/2026,C1349,West,Postpaid,Social Media,3,"Porting request is taking forever and I get no information about the status. Considering a competitor now, fed up with this."
+26/09/2026,C1280,East,Postpaid,Email,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+26/09/2026,C1121,East,Enterprise,Call Centre,4,Please tell me how to activate international roaming.
+26/09/2026,C1241,South,Postpaid,Website,3,I was charged twice for the same plan this month. Please refund the double charge.
+27/09/2026,C1311,Central,Enterprise,Store,1,"No signal at my home since last week, calls and data both fail indoors."
+27/09/2026,C1106,South,Postpaid,Call Centre,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+27/09/2026,C1103,East,Enterprise,Email,1,Roaming charges were added even though I never left the city. If this continues I will port out.
+27/09/2026,C1258,South,Postpaid,Website,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+27/09/2026,C1016,Central,Prepaid,Call Centre,1,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+27/09/2026,C1170,Central,Prepaid,App,1,Porting request is taking forever and I get no information about the status.
+27/09/2026,C1291,East,Prepaid,Call Centre,1,"Tower near my office seems down again, no network all morning."
+28/09/2026,C1086,West,Broadband,Website,1,Broadband has been down for three days and the technician did not come.
+28/09/2026,C1328,Central,Enterprise,Call Centre,5,"The app is easy to use and I get instant alerts, highly recommend."
+28/09/2026,C1086,East,Prepaid,Email,5,"Smooth recharge process and the plan is affordable, good value for money."
+28/09/2026,C1017,East,Postpaid,Call Centre,1,"Plan validity was reduced without any notice, this is misleading."
+29/09/2026,C1050,North,Broadband,Call Centre,4,"Great offers on the new plan, I saved a lot this month."
+29/09/2026,C1068,East,Broadband,App,2,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+29/09/2026,C1358,South,Postpaid,App,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+29/09/2026,C1331,West,Broadband,Social Media,3,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. This is the last straw, I will cancel my connection."
+29/09/2026,C1057,West,Broadband,Social Media,4,"Calls are clear and the signal is stable even indoors, happy with the service."
+29/09/2026,C1122,North,Broadband,Call Centre,1,Broadband has been down for three days and the technician did not come.
+29/09/2026,C1047,East,Prepaid,Social Media,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+29/09/2026,C1065,Central,Prepaid,Store,1,SIM got blocked suddenly and the store keeps asking for the same documents again.
+29/09/2026,C1123,West,Postpaid,App,2,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+30/09/2026,C1092,South,Broadband,Social Media,3,Signal drops to zero every evening near the market. Network issue is not being fixed.
+30/09/2026,C1231,West,Prepaid,Store,2,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+30/09/2026,C1260,North,Prepaid,Social Media,2,Too many promotional calls and SMS every day even though DND is on.
+30/09/2026,C1044,South,Enterprise,Email,5,Fibre installation was quick and the technician was professional.
+30/09/2026,C1150,South,Postpaid,Email,5,"Great offers on the new plan, I saved a lot this month."
+30/09/2026,C1282,East,Enterprise,Email,1,Offer expired the day before it was advertised to end. I am thinking of switching to another provider.
+30/09/2026,C1000,East,Enterprise,Store,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+30/09/2026,C1181,East,Prepaid,Website,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+01/10/2026,C1222,Central,Postpaid,App,1,Too many promotional calls and SMS every day even though DND is on.
+01/10/2026,C1178,South,Enterprise,App,1,Porting request is taking forever and I get no information about the status.
+01/10/2026,C1259,West,Broadband,Email,4,"The app is easy to use and I get instant alerts, highly recommend."
+01/10/2026,C1356,East,Postpaid,Social Media,3,"Support agent was rude and kept me on hold for 40 minutes. Considering a competitor now, fed up with this."
+01/10/2026,C1096,East,Enterprise,Store,1,"Speed drops badly after the daily limit, fair usage policy was never explained. This is the last straw, I will cancel my connection."
+01/10/2026,C1412,South,Enterprise,Call Centre,1,Data speed was good last month but now it is extremely slow and laggy. I am thinking of switching to another provider.
+01/10/2026,C1343,North,Postpaid,Email,4,"The app is easy to use and I get instant alerts, highly recommend."
+02/10/2026,C1339,West,Postpaid,App,3,Please tell me how to activate international roaming.
+02/10/2026,C1178,South,Postpaid,Website,4,"The app is easy to use and I get instant alerts, highly recommend."
+02/10/2026,C1199,Central,Postpaid,Call Centre,3,Roaming charges were added even though I never left the city. I am thinking of switching to another provider.
+02/10/2026,C1047,South,Postpaid,Store,2,Too many promotional calls and SMS every day even though DND is on.
+02/10/2026,C1205,East,Enterprise,Social Media,3,Can I get a new SIM for my second number?
+02/10/2026,C1187,South,Postpaid,Email,5,Fibre installation was quick and the technician was professional.
+03/10/2026,C1153,West,Broadband,Social Media,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+03/10/2026,C1229,West,Postpaid,Website,1,Fibre installation was delayed by two weeks and nobody informed me.
+03/10/2026,C1165,East,Postpaid,Social Media,1,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+03/10/2026,C1179,West,Broadband,Social Media,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+03/10/2026,C1117,Central,Postpaid,Website,3,Need an invoice copy for last month.
+03/10/2026,C1087,East,Postpaid,Call Centre,2,"Router keeps disconnecting every hour, engineer visits did not help."
+04/10/2026,C1391,East,Broadband,App,4,"The app is easy to use and I get instant alerts, highly recommend."
+04/10/2026,C1327,East,Postpaid,Store,1,"I cannot hear the other person half the time, call quality is terrible. Considering a competitor now, fed up with this."
+05/10/2026,C1160,East,Broadband,Website,4,Need an invoice copy for last month.
+05/10/2026,C1089,East,Prepaid,Store,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+06/10/2026,C1003,East,Prepaid,Email,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+06/10/2026,C1165,Central,Enterprise,Store,1,"My new SIM is still not activated after 4 days, KYC pending with no update."
+06/10/2026,C1223,West,Postpaid,Email,2,"The network is very poor in our area, I get no coverage on the 3rd floor."
+07/10/2026,C1358,East,Enterprise,App,2,Roaming charges were added even though I never left the city. If this continues I will port out.
+07/10/2026,C1398,West,Prepaid,Website,4,"Great offers on the new plan, I saved a lot this month."
+08/10/2026,C1099,East,Prepaid,App,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+08/10/2026,C1294,Central,Broadband,Website,3,Need an invoice copy for last month.
+08/10/2026,C1070,West,Enterprise,Website,1,"Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+08/10/2026,C1038,Central,Broadband,Store,3,I would like to change my billing address.
+09/10/2026,C1366,West,Enterprise,App,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+09/10/2026,C1118,North,Prepaid,Social Media,1,"Roaming charges were added even though I never left the city. Considering a competitor now, fed up with this."
+10/10/2026,C1281,Central,Enterprise,App,2,"The network is very poor in our area, I get no coverage on the 3rd floor."
+10/10/2026,C1135,Central,Broadband,Call Centre,3,How can I check my current plan validity?
+10/10/2026,C1046,North,Enterprise,App,4,"Smooth recharge process and the plan is affordable, good value for money."
+10/10/2026,C1187,West,Postpaid,App,3,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+10/10/2026,C1183,Central,Postpaid,Call Centre,2,Signal drops to zero every evening near the market. Network issue is not being fixed.
+10/10/2026,C1382,South,Prepaid,Email,1,"I called customer care four times, nobody solved my problem and no one called back."
+10/10/2026,C1036,North,Prepaid,Call Centre,1,"Bill amount is much higher than my plan, wrong bill and no explanation. Considering a competitor now, fed up with this."
+10/10/2026,C1135,East,Broadband,App,3,Please tell me how to activate international roaming.
+11/10/2026,C1247,North,Prepaid,Social Media,3,What is the process to upgrade my broadband plan?
+11/10/2026,C1154,West,Broadband,Email,1,Fibre installation was delayed by two weeks and nobody informed me.
+11/10/2026,C1201,West,Broadband,Store,1,Roaming charges were added even though I never left the city.
+11/10/2026,C1032,West,Postpaid,App,3,Need an invoice copy for last month.
+11/10/2026,C1402,South,Broadband,App,1,I was charged twice for the same plan this month. Please refund the double charge.
+12/10/2026,C1315,North,Prepaid,Email,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+12/10/2026,C1356,South,Enterprise,Call Centre,2,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. This is the last straw, I will cancel my connection."
+12/10/2026,C1265,North,Postpaid,Email,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+12/10/2026,C1316,South,Prepaid,Call Centre,3,I would like to change my billing address.
+12/10/2026,C1272,Central,Postpaid,Social Media,2,Raised a complaint two weeks ago and still no response from customer service.
+12/10/2026,C1105,West,Postpaid,App,4,"Calls are clear and the signal is stable even indoors, happy with the service."
+13/10/2026,C1331,North,Prepaid,Email,1,I recharged 399 but the pack was not activated and the balance got deducted.
+13/10/2026,C1017,East,Prepaid,Store,3,"Plan validity was reduced without any notice, this is misleading."
+13/10/2026,C1338,South,Prepaid,Email,5,"Smooth recharge process and the plan is affordable, good value for money."
+13/10/2026,C1051,Central,Broadband,Email,2,"My new SIM is still not activated after 4 days, KYC pending with no update."
+13/10/2026,C1376,South,Broadband,Store,1,"Bill amount is much higher than my plan, wrong bill and no explanation."
+13/10/2026,C1332,Central,Enterprise,App,3,Chat support just sends copy paste answers and closes my ticket without fixing anything. If this continues I will port out.
+13/10/2026,C1030,West,Postpaid,Website,4,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+13/10/2026,C1291,East,Postpaid,Email,1,"Tower near my office seems down again, no network all morning."
+13/10/2026,C1089,East,Broadband,Email,5,"Great offers on the new plan, I saved a lot this month."
+13/10/2026,C1153,North,Broadband,Call Centre,1,Too many promotional calls and SMS every day even though DND is on.
+14/10/2026,C1166,East,Postpaid,Website,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+15/10/2026,C1140,North,Postpaid,Email,3,Need an invoice copy for last month.
+15/10/2026,C1111,West,Prepaid,App,3,What is the process to upgrade my broadband plan?
+15/10/2026,C1411,South,Enterprise,Store,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+16/10/2026,C1065,East,Prepaid,Website,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+16/10/2026,C1294,Central,Prepaid,Email,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+16/10/2026,C1269,East,Enterprise,App,2,"I cannot hear the other person half the time, call quality is terrible."
+16/10/2026,C1135,Central,Prepaid,Call Centre,2,"Bill amount is much higher than my plan, wrong bill and no explanation. I am thinking of switching to another provider."
+17/10/2026,C1127,West,Enterprise,App,2,Porting request is taking forever and I get no information about the status.
+17/10/2026,C1125,South,Enterprise,App,5,Fibre installation was quick and the technician was professional.
+17/10/2026,C1284,West,Prepaid,App,1,Data speed was good last month but now it is extremely slow and laggy.
+17/10/2026,C1033,West,Broadband,Website,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+18/10/2026,C1248,East,Enterprise,Call Centre,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+18/10/2026,C1347,West,Enterprise,Website,1,The cashback offer was not applied to my recharge even though I qualified.
+18/10/2026,C1346,Central,Broadband,Social Media,3,How can I check my current plan validity?
+18/10/2026,C1325,West,Postpaid,Social Media,5,"Great offers on the new plan, I saved a lot this month."
+19/10/2026,C1320,Central,Prepaid,App,5,"The app is easy to use and I get instant alerts, highly recommend."
+19/10/2026,C1317,Central,Broadband,Social Media,2,I recharged 399 but the pack was not activated and the balance got deducted.
+19/10/2026,C1199,Central,Postpaid,App,1,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+19/10/2026,C1353,North,Enterprise,Social Media,3,Can I get a new SIM for my second number?
+19/10/2026,C1165,South,Enterprise,Website,3,What is the process to upgrade my broadband plan?
+19/10/2026,C1349,East,Broadband,Website,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+19/10/2026,C1088,Central,Broadband,App,1,"The network is very poor in our area, I get no coverage on the 3rd floor. If this continues I will port out."
+20/10/2026,C1420,South,Prepaid,Social Media,3,What is the process to upgrade my broadband plan?
+20/10/2026,C1323,Central,Postpaid,Call Centre,1,Offer expired the day before it was advertised to end.
+20/10/2026,C1027,South,Broadband,Website,2,"Spam calls from your marketing team at night, this is harassment."
+20/10/2026,C1038,West,Broadband,Website,1,"Router keeps disconnecting every hour, engineer visits did not help."
+20/10/2026,C1307,West,Postpaid,Store,1,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. I am thinking of switching to another provider."
+20/10/2026,C1046,Central,Prepaid,Website,1,Data speed was good last month but now it is extremely slow and laggy.
+20/10/2026,C1009,South,Postpaid,Website,2,Roaming charges were added even though I never left the city. If this continues I will port out.
+21/10/2026,C1083,West,Enterprise,App,2,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack. If this continues I will port out."
+21/10/2026,C1207,North,Postpaid,App,3,Can I get a new SIM for my second number?
+21/10/2026,C1030,South,Enterprise,Call Centre,1,"I cannot hear the other person half the time, call quality is terrible. This is the last straw, I will cancel my connection."
+21/10/2026,C1016,North,Enterprise,Email,5,"Great offers on the new plan, I saved a lot this month."
+21/10/2026,C1094,North,Broadband,Social Media,3,"Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+21/10/2026,C1212,West,Prepaid,App,1,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+22/10/2026,C1030,East,Broadband,Website,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+22/10/2026,C1225,North,Prepaid,Call Centre,3,Need an invoice copy for last month.
+22/10/2026,C1088,Central,Postpaid,Social Media,1,"No internet since morning, the line is down and support only gives a ticket number. If this continues I will port out."
+22/10/2026,C1194,East,Broadband,Store,1,Broadband has been down for three days and the technician did not come.
+22/10/2026,C1008,East,Prepaid,Email,5,"Smooth recharge process and the plan is affordable, good value for money."
+22/10/2026,C1069,South,Broadband,Call Centre,2,Data speed was good last month but now it is extremely slow and laggy. If this continues I will port out.
+23/10/2026,C1419,East,Postpaid,Email,1,"The network is very poor in our area, I get no coverage on the 3rd floor. I am thinking of switching to another provider."
+23/10/2026,C1115,West,Enterprise,App,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+23/10/2026,C1122,South,Broadband,Email,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+23/10/2026,C1339,North,Broadband,Email,5,Fibre installation was quick and the technician was professional.
+23/10/2026,C1193,Central,Prepaid,Website,2,"Internet speed is very slow after 7 pm, videos keep buffering. I am thinking of switching to another provider."
+23/10/2026,C1328,North,Postpaid,Website,1,VoLTE calls get cut off after 2 minutes every time.
+24/10/2026,C1326,Central,Postpaid,Social Media,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+24/10/2026,C1015,East,Enterprise,Email,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+24/10/2026,C1119,South,Broadband,Email,3,"Plan validity was reduced without any notice, this is misleading."
+24/10/2026,C1006,East,Enterprise,App,3,VoLTE calls get cut off after 2 minutes every time. If this continues I will port out.
+24/10/2026,C1411,Central,Broadband,Website,1,Fibre installation was delayed by two weeks and nobody informed me.
+24/10/2026,C1291,South,Postpaid,Email,2,VoLTE calls get cut off after 2 minutes every time.
+24/10/2026,C1364,South,Postpaid,App,2,My data pack expired early and the benefits were not credited.
+25/10/2026,C1415,South,Broadband,Call Centre,2,Fibre installation was delayed by two weeks and nobody informed me.
+25/10/2026,C1127,West,Broadband,App,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+25/10/2026,C1283,South,Broadband,Call Centre,5,"Smooth recharge process and the plan is affordable, good value for money."
+25/10/2026,C1057,West,Postpaid,App,2,"I cannot hear the other person half the time, call quality is terrible. This is the last straw, I will cancel my connection."
+25/10/2026,C1022,East,Postpaid,Email,4,Need an invoice copy for last month.
+25/10/2026,C1296,North,Broadband,Social Media,2,Fibre installation was delayed by two weeks and nobody informed me.
+25/10/2026,C1181,West,Broadband,Website,1,"I called customer care four times, nobody solved my problem and no one called back."
+26/10/2026,C1094,West,Enterprise,Website,1,My data pack expired early and the benefits were not credited.
+27/10/2026,C1404,South,Enterprise,Social Media,1,SIM got blocked suddenly and the store keeps asking for the same documents again.
+27/10/2026,C1414,West,Enterprise,Call Centre,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+28/10/2026,C1363,Central,Enterprise,Email,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+28/10/2026,C1204,North,Enterprise,Email,2,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack. If this continues I will port out."
+28/10/2026,C1263,West,Enterprise,Call Centre,3,I would like to change my billing address.
+28/10/2026,C1181,West,Postpaid,Email,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+28/10/2026,C1171,South,Prepaid,Social Media,4,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+28/10/2026,C1109,North,Enterprise,App,2,"Router keeps disconnecting every hour, engineer visits did not help."
+28/10/2026,C1316,East,Prepaid,App,5,"The app is easy to use and I get instant alerts, highly recommend."
+28/10/2026,C1354,Central,Enterprise,Call Centre,1,Porting request is taking forever and I get no information about the status.
+29/10/2026,C1343,Central,Enterprise,Email,3,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+29/10/2026,C1316,East,Prepaid,Website,3,"Tower near my office seems down again, no network all morning."
+30/10/2026,C1259,South,Enterprise,Website,1,I recharged 399 but the pack was not activated and the balance got deducted.
+30/10/2026,C1037,North,Broadband,App,5,"Smooth recharge process and the plan is affordable, good value for money."
+30/10/2026,C1052,Central,Broadband,Call Centre,3,SIM got blocked suddenly and the store keeps asking for the same documents again.
+30/10/2026,C1339,Central,Postpaid,Website,3,I would like to change my billing address.
+31/10/2026,C1383,South,Broadband,Email,4,"The app is easy to use and I get instant alerts, highly recommend."
+31/10/2026,C1028,South,Enterprise,Store,1,VoLTE calls get cut off after 2 minutes every time.
+31/10/2026,C1082,North,Enterprise,App,4,Need an invoice copy for last month.
+31/10/2026,C1013,Central,Prepaid,App,5,"Great offers on the new plan, I saved a lot this month."
+31/10/2026,C1185,East,Enterprise,Social Media,4,"Smooth recharge process and the plan is affordable, good value for money."
+31/10/2026,C1024,South,Broadband,Email,1,Fibre installation was delayed by two weeks and nobody informed me. I am thinking of switching to another provider.
+31/10/2026,C1184,Central,Enterprise,Call Centre,3,"Router keeps disconnecting every hour, engineer visits did not help."
+31/10/2026,C1326,West,Enterprise,Email,2,Porting request is taking forever and I get no information about the status.
+31/10/2026,C1393,West,Enterprise,Website,1,"Speed drops badly after the daily limit, fair usage policy was never explained."
+31/10/2026,C1176,South,Broadband,Website,2,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+01/11/2026,C1354,North,Postpaid,App,5,Fibre installation was quick and the technician was professional.
+01/11/2026,C1296,Central,Broadband,Email,3,"No signal at my home since last week, calls and data both fail indoors."
+01/11/2026,C1201,West,Postpaid,Store,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+01/11/2026,C1230,North,Prepaid,Website,1,Data speed was good last month but now it is extremely slow and laggy.
+02/11/2026,C1129,North,Postpaid,Website,5,"Calls are clear and the signal is stable even indoors, happy with the service."
+02/11/2026,C1199,East,Postpaid,App,4,"Smooth recharge process and the plan is affordable, good value for money."
+02/11/2026,C1061,South,Enterprise,Email,2,"Signal drops to zero every evening near the market. Network issue is not being fixed. This is the last straw, I will cancel my connection."
+02/11/2026,C1264,Central,Broadband,Store,4,"Great offers on the new plan, I saved a lot this month."
+02/11/2026,C1361,West,Postpaid,Call Centre,3,Can I get a new SIM for my second number?
+02/11/2026,C1346,South,Postpaid,Store,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+02/11/2026,C1324,Central,Enterprise,Email,2,Raised a complaint two weeks ago and still no response from customer service.
+02/11/2026,C1103,North,Postpaid,Social Media,4,How can I check my current plan validity?
+02/11/2026,C1248,Central,Broadband,Social Media,1,"No internet since morning, the line is down and support only gives a ticket number."
+03/11/2026,C1043,Central,Prepaid,App,3,I would like to change my billing address.
+03/11/2026,C1242,Central,Broadband,Social Media,1,"Router keeps disconnecting every hour, engineer visits did not help."
+03/11/2026,C1170,East,Prepaid,Store,4,Can I get a new SIM for my second number?
+03/11/2026,C1083,West,Broadband,Website,1,"Fibre installation was delayed by two weeks and nobody informed me. Considering a competitor now, fed up with this."
+03/11/2026,C1067,South,Enterprise,Store,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+04/11/2026,C1247,South,Postpaid,App,1,I was charged twice for the same plan this month. Please refund the double charge.
+04/11/2026,C1216,West,Prepaid,Call Centre,1,"Plan validity was reduced without any notice, this is misleading."
+04/11/2026,C1127,West,Prepaid,App,1,"Plan validity was reduced without any notice, this is misleading."
+04/11/2026,C1224,North,Prepaid,Store,4,"Calls are clear and the signal is stable even indoors, happy with the service."
+04/11/2026,C1325,South,Postpaid,Website,2,"Spam calls from your marketing team at night, this is harassment."
+05/11/2026,C1227,South,Enterprise,Email,3,VoLTE calls get cut off after 2 minutes every time.
+05/11/2026,C1131,East,Prepaid,App,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+06/11/2026,C1005,North,Prepaid,Email,2,Broadband has been down for three days and the technician did not come. I am thinking of switching to another provider.
+06/11/2026,C1415,West,Broadband,Call Centre,4,"Great offers on the new plan, I saved a lot this month."
+06/11/2026,C1259,East,Postpaid,Email,1,VoLTE calls get cut off after 2 minutes every time.
+07/11/2026,C1419,East,Prepaid,Call Centre,3,"Tower near my office seems down again, no network all morning."
+07/11/2026,C1358,West,Postpaid,Store,3,Need an invoice copy for last month.
+07/11/2026,C1389,North,Broadband,Email,4,How can I check my current plan validity?
+07/11/2026,C1206,Central,Enterprise,Store,3,Need an invoice copy for last month.
+07/11/2026,C1387,East,Enterprise,Website,1,I was charged twice for the same plan this month. Please refund the double charge.
+07/11/2026,C1083,North,Prepaid,Call Centre,1,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+08/11/2026,C1014,North,Broadband,Call Centre,3,What is the process to upgrade my broadband plan?
+08/11/2026,C1290,West,Postpaid,Store,2,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+08/11/2026,C1273,South,Prepaid,Store,2,I recharged 399 but the pack was not activated and the balance got deducted. I am thinking of switching to another provider.
+09/11/2026,C1311,South,Postpaid,App,1,"Bill amount is much higher than my plan, wrong bill and no explanation."
+09/11/2026,C1335,North,Broadband,Call Centre,2,"Tower near my office seems down again, no network all morning. This is the last straw, I will cancel my connection."
+09/11/2026,C1128,South,Postpaid,Call Centre,2,"Router keeps disconnecting every hour, engineer visits did not help."
+09/11/2026,C1052,Central,Postpaid,Website,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+09/11/2026,C1238,West,Enterprise,Website,2,I was charged twice for the same plan this month. Please refund the double charge.
+09/11/2026,C1323,South,Postpaid,App,3,Too many promotional calls and SMS every day even though DND is on.
+09/11/2026,C1103,North,Broadband,Social Media,5,"The app is easy to use and I get instant alerts, highly recommend."
+09/11/2026,C1257,East,Enterprise,Email,2,Signal drops to zero every evening near the market. Network issue is not being fixed.
+09/11/2026,C1000,North,Enterprise,Store,1,"Dropped calls three times today while talking to a client, very unprofessional."
+10/11/2026,C1388,North,Postpaid,Email,2,"Dropped calls three times today while talking to a client, very unprofessional."
+10/11/2026,C1195,South,Postpaid,Website,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+10/11/2026,C1034,West,Enterprise,Call Centre,4,"Great offers on the new plan, I saved a lot this month."
+10/11/2026,C1086,East,Broadband,App,2,"Speed drops badly after the daily limit, fair usage policy was never explained."
+10/11/2026,C1370,Central,Postpaid,Email,1,Support agent was rude and kept me on hold for 40 minutes.
+10/11/2026,C1319,East,Broadband,Call Centre,2,I recharged 399 but the pack was not activated and the balance got deducted.
+11/11/2026,C1189,West,Prepaid,Call Centre,1,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+11/11/2026,C1012,South,Broadband,Website,4,"The app is easy to use and I get instant alerts, highly recommend."
+12/11/2026,C1176,North,Postpaid,Social Media,3,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+12/11/2026,C1046,West,Broadband,Social Media,2,"Support agent was rude and kept me on hold for 40 minutes. This is the last straw, I will cancel my connection."
+12/11/2026,C1348,North,Prepaid,App,1,"Plan validity was reduced without any notice, this is misleading."
+12/11/2026,C1274,East,Broadband,Email,2,"The network is very poor in our area, I get no coverage on the 3rd floor."
+13/11/2026,C1114,North,Prepaid,Social Media,1,Data speed was good last month but now it is extremely slow and laggy.
+13/11/2026,C1287,North,Enterprise,Store,1,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack. If this continues I will port out."
+13/11/2026,C1328,South,Postpaid,App,5,"The app is easy to use and I get instant alerts, highly recommend."
+13/11/2026,C1003,South,Broadband,Website,1,Chat support just sends copy paste answers and closes my ticket without fixing anything.
+13/11/2026,C1401,Central,Postpaid,Call Centre,5,"The app is easy to use and I get instant alerts, highly recommend."
+14/11/2026,C1411,East,Enterprise,Store,5,Fibre installation was quick and the technician was professional.
+14/11/2026,C1308,South,Prepaid,Store,1,"Recharge failed but the money was deducted, still not refunded after 5 days."
+14/11/2026,C1049,East,Enterprise,Call Centre,2,"My new SIM is still not activated after 4 days, KYC pending with no update."
+14/11/2026,C1244,East,Enterprise,Website,1,"No internet since morning, the line is down and support only gives a ticket number."
+14/11/2026,C1254,South,Prepaid,Call Centre,2,"I called customer care four times, nobody solved my problem and no one called back. I am thinking of switching to another provider."
+14/11/2026,C1265,South,Prepaid,Call Centre,2,"Internet speed is very slow after 7 pm, videos keep buffering."
+14/11/2026,C1181,West,Prepaid,Website,4,Fibre installation was quick and the technician was professional.
+15/11/2026,C1011,South,Prepaid,App,2,"Tower near my office seems down again, no network all morning."
+15/11/2026,C1113,North,Prepaid,Email,3,"Internet speed is very slow after 7 pm, videos keep buffering. Considering a competitor now, fed up with this."
+15/11/2026,C1267,West,Prepaid,Call Centre,1,I recharged 399 but the pack was not activated and the balance got deducted. I am thinking of switching to another provider.
+15/11/2026,C1121,East,Postpaid,Call Centre,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+15/11/2026,C1320,East,Enterprise,App,1,Support agent was rude and kept me on hold for 40 minutes.
+15/11/2026,C1344,North,Broadband,Social Media,2,Fibre installation was delayed by two weeks and nobody informed me.
+16/11/2026,C1098,North,Prepaid,Store,3,Need an invoice copy for last month.
+17/11/2026,C1040,West,Enterprise,Website,3,Can I get a new SIM for my second number?
+17/11/2026,C1163,North,Broadband,Website,5,"The app is easy to use and I get instant alerts, highly recommend."
+17/11/2026,C1292,East,Enterprise,App,3,I would like to change my billing address.
+17/11/2026,C1307,South,Postpaid,Store,5,"Smooth recharge process and the plan is affordable, good value for money."
+17/11/2026,C1264,Central,Broadband,App,2,"Internet speed is very slow after 7 pm, videos keep buffering."
+17/11/2026,C1403,North,Prepaid,Email,1,"I called customer care four times, nobody solved my problem and no one called back."
+17/11/2026,C1167,Central,Postpaid,App,4,Fibre installation was quick and the technician was professional.
+17/11/2026,C1081,North,Postpaid,Social Media,2,Raised a complaint two weeks ago and still no response from customer service.
+17/11/2026,C1351,Central,Prepaid,Website,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+18/11/2026,C1402,North,Postpaid,App,1,"No signal at my home since last week, calls and data both fail indoors."
+18/11/2026,C1103,East,Broadband,Email,1,"VoLTE calls get cut off after 2 minutes every time. Considering a competitor now, fed up with this."
+18/11/2026,C1102,North,Enterprise,Social Media,3,"Internet speed is very slow after 7 pm, videos keep buffering."
+19/11/2026,C1361,West,Enterprise,Store,1,"Tower near my office seems down again, no network all morning."
+19/11/2026,C1140,North,Postpaid,Social Media,2,Signal drops to zero every evening near the market. Network issue is not being fixed.
+19/11/2026,C1171,East,Enterprise,Call Centre,1,"No internet since morning, the line is down and support only gives a ticket number."
+19/11/2026,C1389,Central,Prepaid,Call Centre,3,I would like to change my billing address.
+19/11/2026,C1185,South,Postpaid,Social Media,5,"Great offers on the new plan, I saved a lot this month."
+20/11/2026,C1075,Central,Prepaid,Call Centre,3,Need an invoice copy for last month.
+20/11/2026,C1163,South,Postpaid,Website,1,"Speed drops badly after the daily limit, fair usage policy was never explained."
+20/11/2026,C1042,East,Enterprise,Social Media,2,"No signal at my home since last week, calls and data both fail indoors. Considering a competitor now, fed up with this."
+20/11/2026,C1287,West,Broadband,Call Centre,4,Please tell me how to activate international roaming.
+20/11/2026,C1200,East,Prepaid,Call Centre,1,Data speed was good last month but now it is extremely slow and laggy.
+20/11/2026,C1130,Central,Broadband,Website,2,"Tower near my office seems down again, no network all morning. I am thinking of switching to another provider."
+20/11/2026,C1161,North,Postpaid,Social Media,5,Fibre installation was quick and the technician was professional.
+21/11/2026,C1407,South,Postpaid,App,2,I was charged twice for the same plan this month. Please refund the double charge.
+21/11/2026,C1001,East,Postpaid,Call Centre,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+22/11/2026,C1290,East,Broadband,Website,4,Fibre installation was quick and the technician was professional.
+22/11/2026,C1089,West,Postpaid,Store,4,"Great offers on the new plan, I saved a lot this month."
+22/11/2026,C1299,East,Enterprise,Email,2,Offer expired the day before it was advertised to end.
+22/11/2026,C1160,East,Broadband,Call Centre,1,Signal drops to zero every evening near the market. Network issue is not being fixed.
+22/11/2026,C1131,South,Prepaid,Social Media,3,I recharged 399 but the pack was not activated and the balance got deducted.
+23/11/2026,C1342,West,Prepaid,Social Media,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+23/11/2026,C1250,North,Enterprise,App,3,Too many promotional calls and SMS every day even though DND is on.
+23/11/2026,C1405,North,Prepaid,Call Centre,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+23/11/2026,C1256,Central,Enterprise,App,2,Support agent was rude and kept me on hold for 40 minutes.
+23/11/2026,C1247,West,Broadband,Store,1,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount. Considering a competitor now, fed up with this."
+24/11/2026,C1375,East,Enterprise,Email,1,"Internet speed is very slow after 7 pm, videos keep buffering. If this continues I will port out."
+24/11/2026,C1001,West,Postpaid,Store,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+24/11/2026,C1089,West,Postpaid,App,3,Need an invoice copy for last month.
+24/11/2026,C1192,West,Broadband,Store,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+24/11/2026,C1168,Central,Postpaid,Website,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+25/11/2026,C1038,North,Postpaid,Store,3,Need an invoice copy for last month.
+25/11/2026,C1364,West,Enterprise,Email,3,"Chat support just sends copy paste answers and closes my ticket without fixing anything. Considering a competitor now, fed up with this."
+25/11/2026,C1187,North,Postpaid,Store,4,Fibre installation was quick and the technician was professional.
+25/11/2026,C1127,South,Enterprise,Store,5,Fibre installation was quick and the technician was professional.
+25/11/2026,C1309,South,Enterprise,Store,1,Data speed was good last month but now it is extremely slow and laggy.
+26/11/2026,C1013,East,Prepaid,App,2,"No signal at my home since last week, calls and data both fail indoors."
+26/11/2026,C1075,East,Broadband,Website,2,Signal drops to zero every evening near the market. Network issue is not being fixed.
+26/11/2026,C1213,North,Broadband,Call Centre,4,"Calls are clear and the signal is stable even indoors, happy with the service."
+26/11/2026,C1110,Central,Broadband,Social Media,3,How can I check my current plan validity?
+26/11/2026,C1124,East,Prepaid,App,5,"The app is easy to use and I get instant alerts, highly recommend."
+26/11/2026,C1332,East,Postpaid,Website,1,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+26/11/2026,C1382,North,Prepaid,Call Centre,2,"Speed drops badly after the daily limit, fair usage policy was never explained."
+27/11/2026,C1348,Central,Postpaid,Email,2,"I called customer care four times, nobody solved my problem and no one called back."
+27/11/2026,C1157,West,Enterprise,Store,4,"Great offers on the new plan, I saved a lot this month."
+27/11/2026,C1325,East,Postpaid,Website,1,"Dropped calls three times today while talking to a client, very unprofessional."
+27/11/2026,C1191,West,Enterprise,Store,1,"Spam calls from your marketing team at night, this is harassment."
+27/11/2026,C1164,Central,Broadband,Call Centre,2,Support agent was rude and kept me on hold for 40 minutes.
+28/11/2026,C1267,Central,Enterprise,Store,1,"Internet speed is very slow after 7 pm, videos keep buffering."
+29/11/2026,C1319,East,Prepaid,Email,2,"Internet speed is very slow after 7 pm, videos keep buffering."
+29/11/2026,C1135,Central,Prepaid,Website,4,Fibre installation was quick and the technician was professional.
+29/11/2026,C1026,West,Broadband,Social Media,4,"Smooth recharge process and the plan is affordable, good value for money."
+29/11/2026,C1164,Central,Broadband,App,2,Raised a complaint two weeks ago and still no response from customer service.
+29/11/2026,C1336,Central,Broadband,Website,4,"Great offers on the new plan, I saved a lot this month."
+29/11/2026,C1230,East,Enterprise,Email,3,Can I get a new SIM for my second number?
+29/11/2026,C1158,Central,Broadband,Website,1,"Broadband has been down for three days and the technician did not come. This is the last straw, I will cancel my connection."
+29/11/2026,C1168,North,Prepaid,Website,4,I would like to change my billing address.
+30/11/2026,C1005,North,Enterprise,Email,1,"The network is very poor in our area, I get no coverage on the 3rd floor."
+30/11/2026,C1263,West,Prepaid,Social Media,3,"Hidden charges appeared on my postpaid bill again, nobody explained the extra amount."
+30/11/2026,C1391,East,Prepaid,Website,3,"Signal drops to zero every evening near the market. Network issue is not being fixed. Considering a competitor now, fed up with this."
+30/11/2026,C1197,North,Prepaid,App,4,"The app is easy to use and I get instant alerts, highly recommend."
+01/12/2026,C1215,North,Enterprise,Call Centre,5,"Smooth recharge process and the plan is affordable, good value for money."
+01/12/2026,C1186,South,Enterprise,Call Centre,4,"Calls are clear and the signal is stable even indoors, happy with the service."
+01/12/2026,C1307,West,Broadband,App,4,"The app is easy to use and I get instant alerts, highly recommend."
+01/12/2026,C1142,East,Postpaid,Social Media,2,"I called customer care four times, nobody solved my problem and no one called back. This is the last straw, I will cancel my connection."
+01/12/2026,C1321,West,Broadband,Email,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+01/12/2026,C1295,North,Broadband,Website,2,Fibre installation was delayed by two weeks and nobody informed me.
+01/12/2026,C1306,East,Enterprise,Email,1,"I called customer care four times, nobody solved my problem and no one called back. This is the last straw, I will cancel my connection."
+01/12/2026,C1351,Central,Broadband,Social Media,3,"Speed drops badly after the daily limit, fair usage policy was never explained."
+01/12/2026,C1124,Central,Enterprise,Email,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+02/12/2026,C1330,South,Broadband,Social Media,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+02/12/2026,C1394,North,Enterprise,Store,5,"Smooth recharge process and the plan is affordable, good value for money."
+02/12/2026,C1171,Central,Enterprise,Website,3,Need an invoice copy for last month.
+02/12/2026,C1181,Central,Broadband,Social Media,5,"Great offers on the new plan, I saved a lot this month."
+02/12/2026,C1249,Central,Postpaid,App,2,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+02/12/2026,C1237,East,Prepaid,Call Centre,2,My data pack expired early and the benefits were not credited.
+02/12/2026,C1021,North,Postpaid,Store,3,"Recharge failed but the money was deducted, still not refunded after 5 days. This is the last straw, I will cancel my connection."
+02/12/2026,C1304,Central,Enterprise,App,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+02/12/2026,C1265,Central,Prepaid,Social Media,2,I was charged twice for the same plan this month. Please refund the double charge.
+02/12/2026,C1261,Central,Prepaid,App,3,"No signal at my home since last week, calls and data both fail indoors."
+02/12/2026,C1344,West,Broadband,Store,3,Can I get a new SIM for my second number?
+03/12/2026,C1124,North,Enterprise,Store,4,Fibre installation was quick and the technician was professional.
+03/12/2026,C1276,West,Enterprise,Website,2,"Calls keep dropping in the middle of conversations, voice is breaking all the time."
+03/12/2026,C1110,North,Prepaid,Store,4,"Great offers on the new plan, I saved a lot this month."
+03/12/2026,C1030,North,Postpaid,Social Media,4,"Great offers on the new plan, I saved a lot this month."
+04/12/2026,C1274,North,Postpaid,Social Media,2,"Internet speed is very slow after 7 pm, videos keep buffering."
+04/12/2026,C1015,West,Postpaid,Email,2,"Speed drops badly after the daily limit, fair usage policy was never explained."
+04/12/2026,C1203,North,Broadband,Website,3,"My new SIM is still not activated after 4 days, KYC pending with no update."
+04/12/2026,C1155,Central,Postpaid,Call Centre,2,"The network is very poor in our area, I get no coverage on the 3rd floor."
+04/12/2026,C1165,North,Prepaid,Store,3,"The network is very poor in our area, I get no coverage on the 3rd floor. I am thinking of switching to another provider."
+05/12/2026,C1408,North,Broadband,Email,4,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+05/12/2026,C1243,East,Broadband,Email,1,Broadband has been down for three days and the technician did not come. If this continues I will port out.
+05/12/2026,C1054,North,Broadband,Call Centre,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+05/12/2026,C1070,East,Prepaid,Social Media,2,"Speed drops badly after the daily limit, fair usage policy was never explained. I am thinking of switching to another provider."
+05/12/2026,C1012,West,Postpaid,Social Media,4,Please tell me how to activate international roaming.
+06/12/2026,C1040,North,Prepaid,App,4,Can I get a new SIM for my second number?
+06/12/2026,C1226,East,Broadband,App,4,I would like to change my billing address.
+06/12/2026,C1024,South,Prepaid,Call Centre,5,"Network coverage is excellent and the 5G speed is great, very satisfied."
+06/12/2026,C1298,Central,Postpaid,Social Media,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+06/12/2026,C1208,East,Postpaid,Store,2,"The network is very poor in our area, I get no coverage on the 3rd floor."
+07/12/2026,C1079,South,Enterprise,Website,1,My data pack expired early and the benefits were not credited.
+07/12/2026,C1100,West,Postpaid,Call Centre,3,Broadband has been down for three days and the technician did not come.
+07/12/2026,C1377,North,Prepaid,Call Centre,4,"Network coverage is excellent and the 5G speed is great, very satisfied."
+07/12/2026,C1261,North,Prepaid,Website,4,"Calls are clear and the signal is stable even indoors, happy with the service."
+07/12/2026,C1284,Central,Postpaid,App,1,"The network is very poor in our area, I get no coverage on the 3rd floor. This is the last straw, I will cancel my connection."
+07/12/2026,C1338,South,Postpaid,Website,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+07/12/2026,C1181,East,Prepaid,Email,5,"The app is easy to use and I get instant alerts, highly recommend."
+07/12/2026,C1273,North,Prepaid,Social Media,4,"The app is easy to use and I get instant alerts, highly recommend."
+08/12/2026,C1228,East,Prepaid,App,1,"4G data is crawling, I barely get 1 mbps even though I pay for the unlimited pack."
+08/12/2026,C1198,East,Enterprise,App,5,"Support team replied within an hour and fixed my SIM problem, thank you so much."
+08/12/2026,C1116,South,Enterprise,Website,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+08/12/2026,C1091,Central,Enterprise,Store,3,"Speed drops badly after the daily limit, fair usage policy was never explained."
+08/12/2026,C1176,South,Postpaid,Call Centre,2,"Recharge failed but the money was deducted, still not refunded after 5 days."
+09/12/2026,C1382,South,Broadband,Call Centre,3,I would like to change my billing address.
+09/12/2026,C1111,West,Prepaid,App,4,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+09/12/2026,C1043,South,Postpaid,Social Media,2,"Speed drops badly after the daily limit, fair usage policy was never explained."
+09/12/2026,C1085,East,Enterprise,Social Media,3,Support agent was rude and kept me on hold for 40 minutes.
+09/12/2026,C1162,East,Prepaid,App,3,Please tell me how to activate international roaming.
+10/12/2026,C1271,South,Postpaid,Call Centre,2,"I called customer care four times, nobody solved my problem and no one called back."
+10/12/2026,C1389,East,Prepaid,Call Centre,1,"The network is very poor in our area, I get no coverage on the 3rd floor. If this continues I will port out."
+10/12/2026,C1119,West,Postpaid,Social Media,3,How can I check my current plan validity?
+10/12/2026,C1039,North,Enterprise,Website,2,"Router keeps disconnecting every hour, engineer visits did not help."
+10/12/2026,C1165,South,Broadband,Store,5,"Customer care resolved my billing issue in minutes, the agent was polite and helpful."
+10/12/2026,C1318,West,Prepaid,Social Media,1,The cashback offer was not applied to my recharge even though I qualified.
+10/12/2026,C1089,East,Prepaid,Email,1,"No signal at my home since last week, calls and data both fail indoors."
+10/12/2026,C1101,South,Broadband,Website,5,"Great offers on the new plan, I saved a lot this month."

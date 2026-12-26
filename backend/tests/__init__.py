@@ -1,0 +1,1 @@
+# Test suite root - pytest discovers all test_*.py files here
